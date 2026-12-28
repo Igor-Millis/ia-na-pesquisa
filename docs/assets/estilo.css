@@ -102,5 +102,13 @@ h2{text-transform:uppercase;font-size:1.25rem;border-left:4px solid var(--link);
 .trilha li{margin:0}.trilha a{text-align:center;padding:1.5rem 1rem}.trilha svg{width:3.4rem;height:3.4rem;color:var(--azul);margin-bottom:.7rem}.trilha strong{color:var(--tinta)}.trilha span{font-size:.92rem;color:var(--suave);line-height:1.45;display:block}
 .banner+.caixa .texto>h2:first-child{margin-top:3rem}.num{margin:.4rem 0 .5rem}
 .contraste .banner{background:#000;border-bottom:1px solid #fff}.contraste .trilha svg{color:#ffe600}
-@media(max-width:44rem){.lema{display:none}.trilha{grid-template-columns:1fr 1fr}.trilha li:last-child{grid-column:1/-1}.banner{padding-top:2.2rem}}
-@media print{.barra,.menu,.indice,.proxima,.pedido button,.botoes{display:none}.pagina{display:block}.topo{background:none;color:#000}.marca{color:#000}}
+.trilha{grid-template-columns:repeat(auto-fit,minmax(10.2rem,1fr))}
+select{display:block;width:100%;margin-top:.3rem;padding:.6rem .7rem;border:1px solid var(--eixo);border-radius:5px;font:1rem/1.5 var(--f);background:var(--fundo);color:var(--tinta)}
+.resumo{display:grid;grid-template-columns:repeat(auto-fit,minmax(11rem,1fr));gap:1.2rem;margin:1.6rem 0}
+.mapa{list-style:none;padding:0;margin:0}.mapa li{border-top:1px solid var(--linha);padding:1.1rem 0;margin:0}.mapa p{margin:.5rem 0 .7rem;font-size:.95rem;max-width:44rem}
+.cab{display:flex;justify-content:space-between;gap:.4rem 1rem;flex-wrap:wrap;margin-bottom:.5rem;overflow-wrap:anywhere}
+.selo{font-size:.85rem;font-weight:700;color:var(--suave)}.selo.ia,.selo.codigo{color:var(--verde)}.selo.padronize,.selo.dados,.selo.revisor{color:var(--amar)}
+.barra-h{display:flex;gap:2px;height:1rem}.barra-h i{display:block;min-width:2px}.barra-h i:last-child{border-radius:0 4px 4px 0}
+.legenda i.bl{height:.8rem;width:.8rem;border:0}.acoes{display:flex;gap:.5rem}
+@media(max-width:44rem){.lema{display:none}.trilha{grid-template-columns:1fr 1fr}.banner{padding-top:2.2rem}}
+@media print{#form-mapa,#exemplos,.acoes,.barra,.menu,.indice,.proxima,.pedido button,.botoes{display:none}.pagina{display:block}.topo{background:none;color:#000}.marca{color:#000}}

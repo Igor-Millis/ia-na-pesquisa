@@ -22,12 +22,12 @@ if (atual) { const c = atual.parentElement; c.scrollLeft = atual.offsetLeft - c.
 /* Copiar pedidos */
 $$(".pedido").forEach(p => {
   const b = document.createElement("button");
-  b.className = "mini"; b.type = "button"; b.textContent = "Copiar pedido";
+  b.className = "mini"; b.type = "button"; b.textContent = p.closest("#ficha") ? "Copiar ficha" : "Copiar pedido";
   b.onclick = async () => {
     const alvo = $("pre", p);
     try { await navigator.clipboard.writeText(alvo.textContent); b.textContent = "Copiado"; }
     catch { const s = getSelection(); s.selectAllChildren(alvo); b.textContent = "Texto selecionado: use Ctrl+C"; }
-    setTimeout(() => b.textContent = "Copiar pedido", 2500);
+    setTimeout(() => b.textContent = p.closest("#ficha") ? "Copiar ficha" : "Copiar pedido", 2500);
   };
   p.append(b);
 });
@@ -166,4 +166,105 @@ if (sim) {
   };
   sim.onsubmit = ev => ev.preventDefault(); sim.oninput = desenhar; desenhar();
   let larg = innerWidth; addEventListener("resize", () => { if (innerWidth !== larg) { larg = innerWidth; desenhar(); } });
+}
+
+/* Mapa da rotina */
+const esc = t => String(t).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
+const horas = min => fmt(min / 60) + " h";
+const CAMINHOS = {
+  codigo: ["Automatize com código", "Peça à IA que escreva a fórmula ou o script. Teste com um caso que você já conhece."],
+  ia: ["Use IA no rascunho", "Escreva um pedido padrão, guarde-o e revise sempre contra a fonte."],
+  padronize: ["Padronize antes", "Escreva o passo a passo e repita igual três vezes. Depois volte a este mapa."],
+  dados: ["Proteja os dados", "Não envie esses dados à IA. Peça só o código, com uma tabela fictícia de mesmas colunas, e rode localmente."],
+  pessoa: ["Mantenha com você", "Use a IA, no máximo, para criticar seu raciocínio."],
+  revisor: ["Ache quem confira", "Sem alguém que avalie o resultado, a economia de tempo é risco."],
+  nao: ["Não compensa mudar", "O jeito novo não é mais rápido. Deixe como está."],
+};
+function classificar(t) {
+  const poupa = (t.antes - t.depois) * t.vezes;
+  const c = t.tipo === "decisao" ? "pessoa" : poupa <= 0 ? "nao" : t.padrao === "nao" ? "padronize" : t.conferir === "nao" ? "revisor" : t.dado === "pessoal" ? "dados" : t.tipo === "regra" ? "codigo" : "ia";
+  return { ...t, caminho: c, total: t.antes * t.vezes, poupa: c === "ia" || c === "codigo" ? poupa : 0, depende: ["padronize", "revisor", "dados"].includes(c) ? poupa : 0 };
+}
+const formMapa = $("#form-mapa");
+if (formMapa) {
+  const saida = $("#mapa-saida");
+  const EX = [
+    ["Atualizar planilha de indicadores", 120, 30, 2, "regra", "sim", "publico", "sim"],
+    ["Escrever destaques do boletim", 90, 40, 1, "texto", "sim", "publico", "sim"],
+    ["Resumir artigos para o projeto", 60, 35, 6, "texto", "sim", "publico", "sim"],
+    ["Padronizar referências", 45, 15, 2, "regra", "sim", "publico", "sim"],
+    ["Fazer ata de reunião", 50, 25, 4, "texto", "sim", "interno", "sim"],
+    ["Responder pedidos de dados", 40, 20, 8, "texto", "nao", "interno", "sim"],
+    ["Montar slides de resultados", 180, 110, 1, "texto", "sim", "publico", "sim"],
+    ["Escolher o método de análise", 240, 200, 1, "decisao", "nao", "publico", "sim"],
+  ];
+  const campos = ["nome", "antes", "depois", "vezes", "tipo", "padrao", "dado", "conferir"];
+  let tarefas = [], editando = -1;
+  const botao = $("button[type=submit]", formMapa);
+  const modo = i => { editando = i; botao.textContent = i < 0 ? "Adicionar ao mapa" : "Salvar alteração"; };
+  try { const g = JSON.parse(guarda.ler("mapa") || "[]"); if (Array.isArray(g)) tarefas = g.filter(t => t && typeof t.nome === "string" && [t.antes, t.depois, t.vezes].every(Number.isFinite)); } catch { /* mapa salvo inválido */ }
+  const preencher = v => campos.forEach(c => formMapa.elements[c].value = v[c]);
+  EX.forEach(e => {
+    const b = document.createElement("button"); b.type = "button"; b.className = "mini"; b.textContent = e[0];
+    b.onclick = () => { preencher(Object.fromEntries(campos.map((c, i) => [c, e[i]]))); formMapa.elements.antes.focus(); formMapa.elements.antes.select(); };
+    $("#exemplos").append(b);
+  });
+  const baixar = lista => {
+    const cel = v => { let s = typeof v === "number" ? String(v).replace(".", ",") : String(v); if (/^[=+\-@]/.test(s) && typeof v !== "number") s = "'" + s; return `"${s.replace(/"/g, '""')}"`; };
+    const linhas = [["Tarefa", "Minutos hoje", "Minutos depois", "Vezes por mês", "Horas hoje por mês", "Horas que podem voltar", "Caminho", "Próximo passo"],
+      ...lista.map(t => [t.nome, t.antes, t.depois, t.vezes, +(t.total / 60).toFixed(1), +(t.poupa / 60).toFixed(1), ...CAMINHOS[t.caminho]])];
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob(["\ufeff" + linhas.map(l => l.map(cel).join(";")).join("\r\n")], { type: "text/csv;charset=utf-8" }));
+    a.download = "mapa-da-rotina.csv"; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  };
+  const render = () => {
+    guarda.gravar("mapa", JSON.stringify(tarefas));
+    if (!tarefas.length) { saida.innerHTML = `<div class="resultado"><p>Seu mapa aparece aqui quando você adicionar a primeira tarefa.</p></div>`; return; }
+    const l = tarefas.map((t, i) => ({ ...classificar(t), i })).sort((a, b) => b.poupa - a.poupa || b.depende - a.depende || b.total - a.total);
+    const soma = k => l.reduce((s, t) => s + t[k], 0), max = Math.max(...l.map(t => t.total)), p = l[0];
+    saida.innerHTML = `<div class="resumo"><div><span class="num">${horas(soma("total"))}</span>mapeadas por mês</div><div><span class="num">${horas(soma("poupa"))}</span>podem voltar para você</div><div><span class="num">${horas(soma("depende"))}</span>dependem de um ajuste antes</div></div>
+      ${p.poupa ? `<div class="nota"><p><strong>Comece por: ${esc(p.nome)}.</strong> Estimativa de ${horas(p.poupa)} por mês, já com a revisão. ${CAMINHOS[p.caminho][1]}</p></div>` : `<div class="nota"><p><strong>Ainda não há uma tarefa pronta para mudar.</strong> Resolva primeiro o ajuste indicado em cada linha ou inclua outras tarefas.</p></div>`}
+      <div class="legenda"><span><i class="bl" style="background:var(--link)"></i>Pode voltar</span><span><i class="bl" style="background:var(--eixo)"></i>Continua ocupado</span></div>
+      <ol class="mapa">${l.map(t => `<li><div class="cab"><strong>${esc(t.nome)}</strong><span class="selo ${t.caminho}">${CAMINHOS[t.caminho][0]}</span></div>
+        <div class="barra-h" style="width:${Math.max(3, t.total / max * 100)}%" title="${horas(t.total)} por mês hoje; ${horas(t.poupa)} podem voltar">${t.poupa ? `<i style="flex:${t.poupa};background:var(--link)"></i>` : ""}<i style="flex:${t.total - t.poupa};background:var(--eixo)"></i></div>
+        <p>${horas(t.total)} por mês hoje${t.poupa ? `, ${horas(t.poupa)} podem voltar` : t.depende ? `, ${horas(t.depende)} dependem do ajuste` : ""}. ${CAMINHOS[t.caminho][1]}${t.dado === "interno" && t.poupa ? " Como o dado é interno, use só ferramenta autorizada." : ""}</p>
+        <div class="acoes"><button type="button" class="mini" data-ed="${t.i}" aria-label="Editar ${esc(t.nome)}">Editar</button><button type="button" class="mini" data-rm="${t.i}" aria-label="Remover ${esc(t.nome)}">Remover</button></div></li>`).join("")}</ol>
+      <div class="botoes"><button type="button" class="botao" id="mapa-csv">Baixar planilha</button><button type="button" class="botao claro" id="mapa-ficha">Levar a primeira para a ficha</button><button type="button" class="botao claro" id="mapa-limpar">Limpar mapa</button></div>
+      <p style="font-size:.92rem">São estimativas suas. Trate como hipótese até cronometrar.</p>`;
+    $$("[data-rm]", saida).forEach(b => b.onclick = () => { tarefas.splice(+b.dataset.rm, 1); modo(-1); render(); });
+    $$("[data-ed]", saida).forEach(b => b.onclick = () => { preencher(tarefas[+b.dataset.ed]); modo(+b.dataset.ed); formMapa.elements.nome.focus(); });
+    $("#mapa-csv").onclick = () => baixar(l);
+    $("#mapa-limpar").onclick = () => { if (confirm("Apagar todas as tarefas do mapa?")) { tarefas = []; modo(-1); render(); } };
+    $("#mapa-ficha").onclick = () => {
+      const f = $("#ficha").elements;
+      f.tarefa.value = p.nome; f.antes.value = p.antes; f.depois.value = p.depois; f.vezes.value = p.vezes;
+      f.mudanca.value = CAMINHOS[p.caminho][0]; f.problema.value = `Ocupa ${horas(p.total)} por mês`; f.preparo.value = "";
+      $("#ficha").dispatchEvent(new Event("input")); $("#projeto").scrollIntoView();
+    };
+  };
+  formMapa.onsubmit = e => {
+    e.preventDefault();
+    const t = Object.fromEntries(campos.map(c => [c, formMapa.elements[c].value.trim()]));
+    if (!t.nome) return;
+    ["antes", "depois", "vezes"].forEach(c => t[c] = +t[c]);
+    if (editando < 0) tarefas.push(t); else tarefas[editando] = t;
+    modo(-1); formMapa.reset(); render(); formMapa.elements.nome.focus();
+  };
+  render();
+}
+
+/* Ficha de projeto */
+const ficha = $("#ficha");
+if (ficha) {
+  const rodar = () => {
+    const f = ficha.elements, n = k => Math.max(0, +f[k].value || 0), v = k => f[k].value.trim() || "[preencher]";
+    const mes = (n("antes") - n("depois")) * n("vezes") / 60, prep = n("preparo"), semPrep = f.preparo.value === "";
+    const meses = mes > 0 ? prep / mes : 0;
+    const paga = semPrep ? "Informe as horas para preparar e veja quando o esforço se paga." : `O preparo de ${fmt(prep)} h se paga em cerca de ${fmt(meses)} ${meses < 2 ? "mês" : "meses"}.`;
+    const c = $("#ficha-conta");
+    c.className = "resultado " + (mes > 0 && meses <= 12 ? "siga" : "atencao");
+    c.innerHTML = mes > 0 ? `<strong class="sinal">${fmt(mes)} h por mês</strong><p>${paga}${meses > 12 ? " É mais de um ano: procure uma versão menor do projeto." : ""}</p>` : `<strong class="sinal">Sem ganho de tempo</strong><p>Só vale seguir se houver outro motivo, como reduzir erros.</p>`;
+    $("#ficha-texto").textContent = `Projeto: ${v("tarefa")}\nProblema: ${v("problema")}\nO que muda: ${v("mudanca")}\nO que continua com uma pessoa: ${v("pessoa")}\nComo vamos conferir: ${v("conferencia")}\nQuando desistir: ${v("parar")}\nTempo por vez: de ${n("antes")} para ${n("depois")} minutos, com revisão (estimativa)\n` + (mes > 0 ? `Ganho estimado: ${fmt(mes)} h por mês` + (semPrep ? "" : `\nPreparo: ${fmt(prep)} h, pago em cerca de ${fmt(meses)} ${meses < 2 ? "mês" : "meses"}`) : "Ganho de tempo: nenhum");
+  };
+  ficha.onsubmit = e => e.preventDefault(); ficha.oninput = rodar; rodar();
 }

@@ -1,0 +1,96 @@
+<div class="caixa abre"><h1>Mapeie sua rotina e descubra onde estão as horas</h1>
+<p>Antes de escolher uma ferramenta, escolha a tarefa. Liste o que você faz no mês, veja o que vale mudar e saia com um plano.</p>
+<div class="botoes"><a class="botao" href="#mapa">Montar meu mapa</a><a class="botao claro" href="#projeto">Planejar um projeto</a></div></div>
+<div class="caixa pagina">
+{{INDICE}}
+<div class="texto">
+<h2 id="ordem">Nem tudo que é chato pede IA</h2>
+<p>Para cada tarefa, faça estas perguntas na ordem. Pare na primeira que resolver.</p>
+<ol class="decisoes">
+<li><h3>Dá para eliminar?</h3><p>Relatório que ninguém lê não precisa ficar mais rápido. Precisa acabar.</p></li>
+<li><h3>Dá para padronizar?</h3><p>Se cada pessoa faz de um jeito, combinem um modelo antes. Só isso já costuma poupar tempo.</p></li>
+<li><h3>É sempre a mesma regra?</h3><p>Baixar, juntar, somar e formatar são trabalho para código ou fórmula. A IA ajuda a escrever o código; depois ele roda sozinho e dá sempre o mesmo resultado.</p></li>
+<li><h3>É texto, resumo ou organização de ideias?</h3><p>Aqui a IA generativa rende mais: ela faz o rascunho e você revisa.</p></li>
+<li><h3>É decisão ou julgamento?</h3><p>Fica com você. No máximo, peça à IA que critique o seu raciocínio.</p></li>
+</ol>
+<h2 id="mapa">Seu mapa da rotina</h2>
+<p>Inclua de 5 a 10 tarefas. Na dúvida, chute os minutos agora e corrija depois de cronometrar. O mapa fica salvo só neste navegador; mesmo assim, não escreva nomes de pessoas nem informação sigilosa.</p>
+<div class="painel">
+<p class="campo" style="margin-bottom:.5rem">Comece por um exemplo ou preencha do zero:</p>
+<div class="opcoes" id="exemplos"></div>
+<form id="form-mapa" style="margin-top:1.4rem">
+<label class="campo">Tarefa<input type="text" name="nome" maxlength="80" required placeholder="Ex.: atualizar a planilha de indicadores"></label>
+<div class="campos" style="margin:1rem 0">
+<label>Minutos hoje, por vez<input type="number" name="antes" min="1" max="6000" required></label>
+<label>Minutos depois, com revisão<input type="number" name="depois" min="0" max="6000" required></label>
+<label>Vezes por mês<input type="number" name="vezes" min="0.1" max="500" step="any" required></label>
+</div>
+<div class="campos" style="margin-bottom:1.2rem">
+<label>O que é, na maior parte?<select name="tipo"><option value="texto">Texto, resumo ou ideias</option><option value="regra">Regra fixa: copiar, somar, formatar</option><option value="decisao">Decisão ou julgamento</option></select></label>
+<label>Os passos são sempre os mesmos?<select name="padrao"><option value="sim">Sim, ou quase</option><option value="nao">Não, mudam a cada vez</option></select></label>
+<label>Que dado ela usa?<select name="dado"><option value="publico">Público</option><option value="interno">Interno</option><option value="pessoal">Pessoal ou sigiloso</option></select></label>
+<label>Você consegue conferir o resultado?<select name="conferir"><option value="sim">Sim</option><option value="nao">Não</option></select></label>
+</div>
+<button class="botao" type="submit">Adicionar ao mapa</button>
+</form>
+</div>
+<div id="mapa-saida" aria-live="polite"></div>
+<h2 id="etapas">Olhe por dentro: uma tarefa são várias etapas</h2>
+<p>“Fazer o boletim” não é uma tarefa só. Quando você abre o processo, percebe que cada etapa pede uma solução diferente. Os tempos abaixo são ilustrativos.</p>
+<div class="rolar"><table><caption>Boletim mensal de indicadores, em minutos por edição</caption>
+<thead><tr><th scope="col">Etapa</th><th scope="col">Quem faz depois</th><th scope="col" class="n">Hoje</th><th scope="col" class="n">Depois</th></tr></thead>
+<tbody>
+<tr><th scope="row">Baixar a base</th><td>Código</td><td class="n">30</td><td class="n">5</td></tr>
+<tr><th scope="row">Limpar e conferir</th><td>Código, com alerta para você</td><td class="n">90</td><td class="n">30</td></tr>
+<tr><th scope="row">Calcular indicadores</th><td>Código</td><td class="n">60</td><td class="n">10</td></tr>
+<tr><th scope="row">Montar tabelas e gráficos</th><td>Código</td><td class="n">60</td><td class="n">15</td></tr>
+<tr><th scope="row">Escrever os destaques</th><td>IA no rascunho, você no texto final</td><td class="n">90</td><td class="n">40</td></tr>
+<tr><th scope="row">Revisar números e texto</th><td>Você</td><td class="n">40</td><td class="n">50</td></tr>
+<tr><th scope="row">Aprovar e publicar</th><td>Você</td><td class="n">20</td><td class="n">20</td></tr>
+<tr class="destaque"><th scope="row">Total</th><td></td><td class="n">390</td><td class="n">170</td></tr>
+</tbody></table></div>
+<p>Repare em duas coisas. A maior parte do ganho vem de código, não de texto gerado. E a revisão ficou <strong>mais longa</strong>: se o seu plano corta a revisão, refaça a conta.</p>
+<div class="nota"><p><strong>Faça com a sua tarefa mais demorada.</strong> Na próxima vez que executá-la, anote cada etapa, os minutos, de onde vem o arquivo e onde você costuma esperar ou refazer. Uma execução anotada vale mais do que uma lista de memória.</p></div>
+<h2 id="pesquisa">Mapa de um projeto de pesquisa</h2>
+<p>Use como roteiro para marcar onde a IA entra no seu projeto e onde você precisa parar e conferir.</p>
+<div class="rolar"><table>
+<thead><tr><th scope="col">Fase</th><th scope="col">A IA pode ajudar a</th><th scope="col">Fica com você</th><th scope="col">Pare e confira</th></tr></thead>
+<tbody>
+<tr><th scope="row">Pergunta</th><td>Listar recortes e objeções</td><td>Escolher a pergunta</td><td>Alguém vai usar a resposta?</td></tr>
+<tr><th scope="row">Literatura</th><td>Triar textos e montar o quadro de leitura</td><td>Ler o que será citado</td><td>Cada referência existe e diz aquilo?</td></tr>
+<tr><th scope="row">Dados</th><td>Escrever código de coleta e limpeza</td><td>Definir fonte e critérios</td><td>Os totais batem com a fonte?</td></tr>
+<tr><th scope="row">Análise</th><td>Programar o método e os testes</td><td>Escolher o método e interpretar</td><td>O resultado ganha de uma referência simples?</td></tr>
+<tr><th scope="row">Redação</th><td>Propor estrutura e simplificar trechos</td><td>Conclusões e ressalvas</td><td>Todo número está na tabela?</td></tr>
+<tr><th scope="row">Divulgação</th><td>Adaptar para resumo, slide e postagem</td><td>Aprovar cada versão</td><td>A versão curta manteve as ressalvas?</td></tr>
+</tbody></table></div>
+<h2 id="projeto">Ficha do seu projeto de melhoria</h2>
+<p>Escolha uma tarefa do mapa e preencha a ficha. Ela cabe em uma mensagem para a equipe ou a chefia e mostra em quanto tempo o esforço se paga.</p>
+<form class="painel" id="ficha">
+<div class="campos">
+<label>Tarefa ou processo<input type="text" name="tarefa" value="Boletim mensal de indicadores"></label>
+<label>O que incomoda hoje<input type="text" name="problema" value="Copiar dados à mão toma quase um dia"></label>
+<label>O que muda<input type="text" name="mudanca" value="Código coleta e calcula; IA rascunha os destaques"></label>
+<label>O que continua com uma pessoa<input type="text" name="pessoa" value="Revisão dos números e aprovação"></label>
+<label>Como vamos conferir<input type="text" name="conferencia" value="Uma edição feita dos dois jeitos, lado a lado"></label>
+<label>Quando desistir<input type="text" name="parar" value="Se a revisão achar mais erros do que hoje"></label>
+<label>Minutos hoje, por vez<input type="number" name="antes" min="0" value="390"></label>
+<label>Minutos depois, com revisão<input type="number" name="depois" min="0" value="170"></label>
+<label>Vezes por mês<input type="number" name="vezes" min="0" step="any" value="1"></label>
+<label>Horas para preparar<input type="number" name="preparo" min="0" step="any" value="8"></label>
+</div>
+<div id="ficha-conta" class="resultado" style="margin:1.2rem 0" aria-live="polite"></div>
+<div class="pedido" style="margin-bottom:0"><pre id="ficha-texto"></pre></div>
+</form>
+<h2 id="agenda">Do mapa à prática em 30 dias</h2>
+<div class="rolar"><table>
+<thead><tr><th scope="col">Quando</th><th scope="col">O que fazer</th><th scope="col">Tempo seu</th></tr></thead>
+<tbody>
+<tr><th scope="row">Dias 1 a 5</th><td>Anotar as tarefas e os minutos no fim de cada dia</td><td>5 min por dia</td></tr>
+<tr><th scope="row">Dia 6</th><td>Preencher o mapa e escolher <strong>uma</strong> tarefa</td><td>30 min</td></tr>
+<tr><th scope="row">Dias 7 a 10</th><td>Separar a tarefa em etapas e preencher a ficha</td><td>1 h</td></tr>
+<tr><th scope="row">Dias 11 a 20</th><td>Testar do jeito novo sem abandonar o antigo</td><td>O tempo da tarefa, em dobro</td></tr>
+<tr><th scope="row">Dias 21 a 29</th><td>Repetir só do jeito novo, cronometrando com revisão</td><td>O tempo da tarefa</td></tr>
+<tr><th scope="row">Dia 30</th><td>Comparar minutos e erros. Manter, ajustar ou abandonar</td><td>30 min</td></tr>
+</tbody></table></div>
+<p>Decida também para onde vão as horas que sobrarem. Sem um destino, elas somem em outras demandas. Reserve na agenda o tempo para a análise ou a leitura que você vem adiando.</p>
+</div></div>
