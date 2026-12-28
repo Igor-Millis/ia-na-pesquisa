@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mapeie sua rotina e descubra onde estão as horas | Igor Millis</title>
-<meta name="description" content="Ferramenta para listar suas tarefas, ver onde a IA ou o código poupam tempo e montar um plano de 30 dias.">
+<title>Mapeamento de processos para aplicação de IA | Igor Millis</title>
+<meta name="description" content="Método em seis fases, com fluxogramas, matriz de priorização, riscos, responsabilidades e indicadores.">
 <meta name="author" content="Igor Millis">
 <link rel="canonical" href="https://igor-millis.github.io/ia-na-pesquisa/mapa.html">
-<meta property="og:title" content="Mapeie sua rotina e descubra onde estão as horas">
-<meta property="og:description" content="Ferramenta para listar suas tarefas, ver onde a IA ou o código poupam tempo e montar um plano de 30 dias.">
+<meta property="og:title" content="Mapeamento de processos para aplicação de IA">
+<meta property="og:description" content="Método em seis fases, com fluxogramas, matriz de priorização, riscos, responsabilidades e indicadores.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://igor-millis.github.io/ia-na-pesquisa/mapa.html">
 <meta property="og:locale" content="pt_BR">
@@ -16,13 +16,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap">
-<link rel="stylesheet" href="assets/estilo.css?v=3">
-<script src="assets/site.js?v=3" defer></script>
+<link rel="stylesheet" href="assets/estilo.css?v=4">
+<script src="assets/site.js?v=4" defer></script>
 </head>
 <body>
 <a class="pular" href="#conteudo">Ir para o conteúdo</a>
 <div class="barra"><div class="caixa">
-<div class="pessoal"><a href="https://igor-millis.github.io/pt/">Meu portfólio</a><a href="https://github.com/Igor-Millis">GitHub</a><a href="https://www.linkedin.com/in/igor-millis-3aa9551a6/">LinkedIn</a></div>
+<div class="pessoal"><a href="https://igor-millis.github.io/pt/">Portfólio</a><a href="https://github.com/Igor-Millis">GitHub</a><a href="https://www.linkedin.com/in/igor-millis-3aa9551a6/">LinkedIn</a></div>
 <div class="acesso" role="group" aria-label="Acessibilidade">
 <button type="button" data-contraste aria-pressed="false">Contraste</button>
 <button type="button" data-fonte="-1" aria-label="Diminuir texto">A-</button>
@@ -30,113 +30,231 @@
 <button type="button" data-fonte="1" aria-label="Aumentar texto">A+</button>
 </div></div></div>
 <header class="topo"><div class="caixa">
-<a class="marca" href="./"><strong>IGOR MILLIS</strong><span>IA NA PESQUISA<br>GUIA PRÁTICO</span></a>
-<p class="lema">Um guia pessoal de IA<br>para quem trabalha com pesquisa</p>
+<a class="marca" href="./"><strong>IGOR MILLIS</strong><span>INTELIGÊNCIA ARTIFICIAL<br>APLICADA À PESQUISA</span></a>
+<p class="lema">Projeto pessoal<br>Método, aplicação e avaliação</p>
 </div></header>
-<nav class="menu" aria-label="Principal"><div class="caixa"><a href="./">Apresentação</a><a href="teoria.html">Teoria</a><a href="pratica.html">Prática</a><a href="mapa.html" aria-current=page>Mapeie sua rotina</a><a href="previsoes.html">Previsões</a><a href="regras.html">Cuidados</a><a href="comunicar.html">Como ensinar</a><a href="fontes.html">Fontes</a></div></nav>
+<nav class="menu" aria-label="Principal"><div class="caixa"><a href="./">Apresentação</a><a href="teoria.html">Fundamentos</a><a href="mapa.html" aria-current=page>Mapeamento</a><a href="pratica.html">Aplicações</a><a href="previsoes.html">Caso didático</a><a href="regras.html">Conformidade</a><a href="comunicar.html">Capacitação</a><a href="fontes.html">Referências</a></div></nav>
 <main id="conteudo">
-<div class="caixa abre"><h1>Mapeie sua rotina e descubra onde estão as horas</h1>
-<p>Antes de escolher uma ferramenta, escolha a tarefa. Liste o que você faz no mês, veja o que vale mudar e saia com um plano.</p>
-<div class="botoes"><a class="botao" href="#mapa">Montar meu mapa</a><a class="botao claro" href="#projeto">Planejar um projeto</a></div></div>
+<div class="caixa abre"><h1>Mapeamento de processos para aplicação de IA</h1>
+<p>Método para identificar, modelar e priorizar processos de pesquisa, definir em quais etapas a IA é adequada e avaliar o resultado antes da adoção definitiva.</p>
+<div class="botoes"><a class="botao" href="#modelagem">Modelar um processo</a><a class="botao claro" href="#priorizacao">Priorizar processos</a></div></div>
 <div class="caixa pagina">
-<nav class="indice" aria-label="Nesta página"><p>Nesta página</p><ol><li><a href="#ordem">Nem tudo que é chato pede IA</a></li><li><a href="#mapa">Seu mapa da rotina</a></li><li><a href="#etapas">Olhe por dentro: uma tarefa são várias etapas</a></li><li><a href="#pesquisa">Mapa de um projeto de pesquisa</a></li><li><a href="#projeto">Ficha do seu projeto de melhoria</a></li><li><a href="#agenda">Do mapa à prática em 30 dias</a></li></ol></nav>
+<nav class="indice" aria-label="Nesta página"><p>Nesta página</p><ol><li><a href="#metodo">Visão geral do método</a></li><li><a href="#macroprocessos">Mapa de macroprocessos da pesquisa</a></li><li><a href="#inventario">Fase 1: inventário de processos</a></li><li><a href="#modelagem">Fases 2 e 5: modelagem do processo</a></li><li><a href="#priorizacao">Fase 3: matriz de priorização</a></li><li><a href="#diagnostico">Fase 4: destinação de cada etapa</a></li><li><a href="#riscos">Riscos e controles</a></li><li><a href="#responsabilidades">Matriz de responsabilidades</a></li><li><a href="#piloto">Fase 6: piloto e indicadores</a></li><li><a href="#projeto">Termo de abertura do projeto</a></li></ol></nav>
 <div class="texto">
-<h2 id="ordem">Nem tudo que é chato pede IA</h2>
-<p>Para cada tarefa, faça estas perguntas na ordem. Pare na primeira que resolver.</p>
-<ol class="decisoes">
-<li><h3>Dá para eliminar?</h3><p>Relatório que ninguém lê não precisa ficar mais rápido. Precisa acabar.</p></li>
-<li><h3>Dá para padronizar?</h3><p>Se cada pessoa faz de um jeito, combinem um modelo antes. Só isso já costuma poupar tempo.</p></li>
-<li><h3>É sempre a mesma regra?</h3><p>Baixar, juntar, somar e formatar são trabalho para código ou fórmula. A IA ajuda a escrever o código; depois ele roda sozinho e dá sempre o mesmo resultado.</p></li>
-<li><h3>É texto, resumo ou organização de ideias?</h3><p>Aqui a IA generativa rende mais: ela faz o rascunho e você revisa.</p></li>
-<li><h3>É decisão ou julgamento?</h3><p>Fica com você. No máximo, peça à IA que critique o seu raciocínio.</p></li>
+<h2 id="metodo">Visão geral do método</h2>
+<p>O método tem seis fases. Cada fase gera um produto documentado, e três pontos de decisão (D1 a D3) determinam se o trabalho prossegue. A tecnologia só é definida a partir da quarta fase, depois que o processo atual foi compreendido e priorizado.</p>
+<figure>
+<ol class="fases">
+<li><b>1</b><h3>Inventário</h3><p>Relacionar os processos da equipe</p><span>Lista de processos</span></li>
+<li><b>2</b><h3>Modelagem atual</h3><p>Representar o processo como ele ocorre</p><span>Fluxograma atual</span></li>
+<li class="d"><b>3</b><h3>Priorização</h3><p>Pontuar impacto e viabilidade</p><span>Matriz de priorização</span><em>D1: processo selecionado</em></li>
+<li><b>4</b><h3>Diagnóstico</h3><p>Analisar etapas, esperas e riscos</p><span>Destinação por etapa</span></li>
+<li class="d"><b>5</b><h3>Redesenho</h3><p>Definir o novo fluxo e os controles</p><span>Fluxograma redesenhado</span><em>D2: conformidade aprovada</em></li>
+<li class="d"><b>6</b><h3>Piloto e controle</h3><p>Testar em paralelo e medir</p><span>Relatório do piloto</span><em>D3: adotar, ajustar ou encerrar</em></li>
 </ol>
-<h2 id="mapa">Seu mapa da rotina</h2>
-<p>Inclua de 5 a 10 tarefas. Na dúvida, chute os minutos agora e corrija depois de cronometrar. O mapa fica salvo só neste navegador; mesmo assim, não escreva nomes de pessoas nem informação sigilosa.</p>
-<div class="painel">
-<p class="campo" style="margin-bottom:.5rem">Comece por um exemplo ou preencha do zero:</p>
-<div class="opcoes" id="exemplos"></div>
-<form id="form-mapa" style="margin-top:1.4rem">
-<label class="campo">Tarefa<input type="text" name="nome" maxlength="80" required placeholder="Ex.: atualizar a planilha de indicadores"></label>
-<div class="campos" style="margin:1rem 0">
-<label>Minutos hoje, por vez<input type="number" name="antes" min="1" max="6000" required></label>
-<label>Minutos depois, com revisão<input type="number" name="depois" min="0" max="6000" required></label>
-<label>Vezes por mês<input type="number" name="vezes" min="0.1" max="500" step="any" required></label>
+<figcaption>Figura 1. Fases, produtos e pontos de decisão.</figcaption>
+</figure>
+<p>A representação dos fluxos usa uma versão simplificada da notação <a href="https://www.omg.org/spec/BPMN/2.0.2/">BPMN 2.0.2</a>. A identificação do contexto, a medição e o tratamento de riscos seguem a lógica do <a href="https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf">AI Risk Management Framework</a>, do NIST. Os critérios de pontuação e os pesos são uma proposta do autor e devem ser ajustados a cada equipe.</p>
+
+<h2 id="macroprocessos">Mapa de macroprocessos da pesquisa</h2>
+<p>O mapa situa cada processo no conjunto da atividade de pesquisa e indica o recurso predominante em cada etapa finalística. A indicação é um ponto de partida: a destinação definitiva depende da análise de cada etapa.</p>
+<figure>
+<div class="macro">
+<div class="banda"><h3>Gerenciais</h3><ul><li>Definição da agenda</li><li>Gestão de projetos</li><li>Avaliação de resultados</li></ul></div>
+<div class="banda fin"><h3>Finalísticos</h3><ol>
+<li class="pes"><strong>Concepção</strong>Pergunta, hipóteses e plano<span>Pessoa</span></li>
+<li class="ia"><strong>Revisão de literatura</strong>Triagem e fichamento<span>IA com validação</span></li>
+<li class="cod"><strong>Dados</strong>Coleta, tratamento e consistência<span>Código</span></li>
+<li class="cod"><strong>Análise</strong>Cálculo, modelos e testes<span>Código</span></li>
+<li class="ia"><strong>Redação</strong>Minuta, revisão e adaptação<span>IA com validação</span></li>
+<li class="pes"><strong>Publicação</strong>Aprovação e responsabilidade<span>Pessoa</span></li>
+</ol></div>
+<div class="banda"><h3>De suporte</h3><ul><li>Gestão de dados</li><li>Tecnologia e segurança</li><li>Documentação e acervo</li><li>Conformidade normativa</li></ul></div>
 </div>
-<div class="campos" style="margin-bottom:1.2rem">
-<label>O que é, na maior parte?<select name="tipo"><option value="texto">Texto, resumo ou ideias</option><option value="regra">Regra fixa: copiar, somar, formatar</option><option value="decisao">Decisão ou julgamento</option></select></label>
-<label>Os passos são sempre os mesmos?<select name="padrao"><option value="sim">Sim, ou quase</option><option value="nao">Não, mudam a cada vez</option></select></label>
-<label>Que dado ela usa?<select name="dado"><option value="publico">Público</option><option value="interno">Interno</option><option value="pessoal">Pessoal ou sigiloso</option></select></label>
-<label>Você consegue conferir o resultado?<select name="conferir"><option value="sim">Sim</option><option value="nao">Não</option></select></label>
-</div>
-<button class="botao" type="submit">Adicionar ao mapa</button>
-</form>
-</div>
-<div id="mapa-saida" aria-live="polite"></div>
-<h2 id="etapas">Olhe por dentro: uma tarefa são várias etapas</h2>
-<p>“Fazer o boletim” não é uma tarefa só. Quando você abre o processo, percebe que cada etapa pede uma solução diferente. Os tempos abaixo são ilustrativos.</p>
-<div class="rolar"><table><caption>Boletim mensal de indicadores, em minutos por edição</caption>
-<thead><tr><th scope="col">Etapa</th><th scope="col">Quem faz depois</th><th scope="col" class="n">Hoje</th><th scope="col" class="n">Depois</th></tr></thead>
-<tbody>
-<tr><th scope="row">Baixar a base</th><td>Código</td><td class="n">30</td><td class="n">5</td></tr>
-<tr><th scope="row">Limpar e conferir</th><td>Código, com alerta para você</td><td class="n">90</td><td class="n">30</td></tr>
-<tr><th scope="row">Calcular indicadores</th><td>Código</td><td class="n">60</td><td class="n">10</td></tr>
-<tr><th scope="row">Montar tabelas e gráficos</th><td>Código</td><td class="n">60</td><td class="n">15</td></tr>
-<tr><th scope="row">Escrever os destaques</th><td>IA no rascunho, você no texto final</td><td class="n">90</td><td class="n">40</td></tr>
-<tr><th scope="row">Revisar números e texto</th><td>Você</td><td class="n">40</td><td class="n">50</td></tr>
-<tr><th scope="row">Aprovar e publicar</th><td>Você</td><td class="n">20</td><td class="n">20</td></tr>
-<tr class="destaque"><th scope="row">Total</th><td></td><td class="n">390</td><td class="n">170</td></tr>
-</tbody></table></div>
-<p>Repare em duas coisas. A maior parte do ganho vem de código, não de texto gerado. E a revisão ficou <strong>mais longa</strong>: se o seu plano corta a revisão, refaça a conta.</p>
-<div class="nota"><p><strong>Faça com a sua tarefa mais demorada.</strong> Na próxima vez que executá-la, anote cada etapa, os minutos, de onde vem o arquivo e onde você costuma esperar ou refazer. Uma execução anotada vale mais do que uma lista de memória.</p></div>
-<h2 id="pesquisa">Mapa de um projeto de pesquisa</h2>
-<p>Use como roteiro para marcar onde a IA entra no seu projeto e onde você precisa parar e conferir.</p>
+<div class="legenda"><span><i class="q pes"></i>Pessoa</span><span><i class="q cod"></i>Código</span><span><i class="q ia"></i>IA com validação humana</span></div>
+<figcaption>Figura 2. Macroprocessos de pesquisa e recurso predominante.</figcaption>
+</figure>
+
+<h2 id="inventario">Fase 1: inventário de processos</h2>
+<p>O inventário reúne as informações mínimas para comparar processos. Recomenda-se preenchê-lo em entrevista de cerca de 30 minutos com quem executa a atividade e confirmar os tempos por observação ou registro.</p>
 <div class="rolar"><table>
-<thead><tr><th scope="col">Fase</th><th scope="col">A IA pode ajudar a</th><th scope="col">Fica com você</th><th scope="col">Pare e confira</th></tr></thead>
+<thead><tr><th scope="col">Campo</th><th scope="col">O que registrar</th><th scope="col">Exemplo</th></tr></thead>
 <tbody>
-<tr><th scope="row">Pergunta</th><td>Listar recortes e objeções</td><td>Escolher a pergunta</td><td>Alguém vai usar a resposta?</td></tr>
-<tr><th scope="row">Literatura</th><td>Triar textos e montar o quadro de leitura</td><td>Ler o que será citado</td><td>Cada referência existe e diz aquilo?</td></tr>
-<tr><th scope="row">Dados</th><td>Escrever código de coleta e limpeza</td><td>Definir fonte e critérios</td><td>Os totais batem com a fonte?</td></tr>
-<tr><th scope="row">Análise</th><td>Programar o método e os testes</td><td>Escolher o método e interpretar</td><td>O resultado ganha de uma referência simples?</td></tr>
-<tr><th scope="row">Redação</th><td>Propor estrutura e simplificar trechos</td><td>Conclusões e ressalvas</td><td>Todo número está na tabela?</td></tr>
-<tr><th scope="row">Divulgação</th><td>Adaptar para resumo, slide e postagem</td><td>Aprovar cada versão</td><td>A versão curta manteve as ressalvas?</td></tr>
+<tr><th scope="row">Processo</th><td>Verbo no infinitivo e objeto</td><td>Elaborar boletim mensal</td></tr>
+<tr><th scope="row">Responsável</th><td>Quem responde pelo resultado</td><td>Coordenação da área</td></tr>
+<tr><th scope="row">Início e fim</th><td>Evento que inicia e que encerra</td><td>Divulgação da base; publicação</td></tr>
+<tr><th scope="row">Entradas e saídas</th><td>Insumos recebidos e produtos entregues</td><td>Microdados; boletim em PDF</td></tr>
+<tr><th scope="row">Volume e esforço</th><td>Execuções por mês e horas de trabalho</td><td>1 execução; 7,6 horas</td></tr>
+<tr><th scope="row">Classificação dos dados</th><td>Público, interno, pessoal ou sigiloso</td><td>Público</td></tr>
+<tr><th scope="row">Problemas conhecidos</th><td>Atrasos, erros recorrentes e retrabalho</td><td>Digitação em duplicidade</td></tr>
 </tbody></table></div>
-<h2 id="projeto">Ficha do seu projeto de melhoria</h2>
-<p>Escolha uma tarefa do mapa e preencha a ficha. Ela cabe em uma mensagem para a equipe ou a chefia e mostra em quanto tempo o esforço se paga.</p>
-<form class="painel" id="ficha">
+
+<h2 id="modelagem">Fases 2 e 5: modelagem do processo</h2>
+<p>O modelador abaixo representa o processo atual e propõe o processo redesenhado a partir das características de cada etapa. O exemplo inicial é um boletim mensal, com tempos ilustrativos. Edite as etapas ou inicie um novo processo.</p>
+<div class="painel" id="modelador">
 <div class="campos">
-<label>Tarefa ou processo<input type="text" name="tarefa" value="Boletim mensal de indicadores"></label>
-<label>O que incomoda hoje<input type="text" name="problema" value="Copiar dados à mão toma quase um dia"></label>
-<label>O que muda<input type="text" name="mudanca" value="Código coleta e calcula; IA rascunha os destaques"></label>
-<label>O que continua com uma pessoa<input type="text" name="pessoa" value="Revisão dos números e aprovação"></label>
-<label>Como vamos conferir<input type="text" name="conferencia" value="Uma edição feita dos dois jeitos, lado a lado"></label>
-<label>Quando desistir<input type="text" name="parar" value="Se a revisão achar mais erros do que hoje"></label>
-<label>Minutos hoje, por vez<input type="number" name="antes" min="0" value="390"></label>
-<label>Minutos depois, com revisão<input type="number" name="depois" min="0" value="170"></label>
-<label>Vezes por mês<input type="number" name="vezes" min="0" step="any" value="1"></label>
-<label>Horas para preparar<input type="number" name="preparo" min="0" step="any" value="8"></label>
+<label>Nome do processo<input type="text" id="p-nome" maxlength="80"></label>
+<label>Execuções por mês<input type="number" id="p-vol" min="0" step="any"></label>
+</div>
+<div id="p-resumo" class="resumo" aria-live="polite"></div>
+<div class="abas" role="group" aria-label="Versão do fluxograma"><button type="button" data-versao="atual" aria-pressed="true">Processo atual</button><button type="button" data-versao="novo" aria-pressed="false">Processo redesenhado</button></div>
+<figure><div id="p-fluxo" class="fluxo"></div>
+<div class="legenda"><span><i class="q pes"></i>Pessoa</span><span><i class="q cod"></i>Código</span><span><i class="q ia"></i>IA generativa</span><span>Círculo: início e fim</span><span>Losango: decisão</span></div>
+<figcaption>Figura 3. <span id="p-legenda"></span></figcaption></figure>
+<div class="rolar"><table id="p-tabela"><caption>Etapas, destinação e condições</caption><thead><tr><th scope="col">Etapa</th><th scope="col">Destinação</th><th scope="col" class="n">Atual</th><th scope="col" class="n">Previsto</th><th scope="col">Ações</th></tr></thead><tbody></tbody></table></div>
+<details id="p-edicao"><summary>Incluir ou editar etapa</summary>
+<form id="p-form">
+<div class="campos">
+<label>Etapa<input type="text" name="nome" maxlength="60" required placeholder="Verbo e objeto"></label>
+<label>Responsável<input type="text" name="resp" maxlength="30" required list="p-resps"></label>
+<label>Natureza<select name="nat"><option value="regra">Regra fixa: coletar, calcular, formatar</option><option value="texto">Linguagem: redigir, resumir, classificar</option><option value="verificacao">Verificação ou revisão</option><option value="julgamento">Julgamento ou decisão</option></select></label>
+<label>Trabalho atual (minutos)<input type="number" name="min" min="0" max="10000" required></label>
+<label>Trabalho humano previsto, com validação (minutos)<input type="number" name="prev" min="0" max="10000" required></label>
+<label>Espera antes da etapa (dias úteis)<input type="number" name="esp" min="0" max="365" step="any" value="0"></label>
+<label>A etapa é necessária?<select name="nec"><option value="sim">Sim</option><option value="nao">Não, pode ser eliminada</option></select></label>
+<label>Existe procedimento padronizado?<select name="pad"><option value="sim">Sim</option><option value="nao">Não</option></select></label>
+<label>O resultado pode ser verificado?<select name="ver"><option value="sim">Sim</option><option value="nao">Não</option></select></label>
+<label>Classificação dos dados<select name="dado"><option value="publico">Público</option><option value="interno">Interno</option><option value="pessoal">Pessoal ou sigiloso</option></select></label>
+<label id="p-ret">Se não conforme, retorna para<select name="ret"></select></label>
+</div>
+<div class="botoes"><button class="botao" type="submit">Incluir etapa</button><button class="botao claro" type="button" id="p-cancelar" hidden>Cancelar edição</button></div>
+</form><datalist id="p-resps"></datalist></details>
+<div class="botoes"><button type="button" class="mini" id="p-svg">Baixar fluxograma (SVG)</button><button type="button" class="mini" id="p-csv">Baixar etapas (planilha)</button><button type="button" class="mini" id="p-novo">Novo processo</button><button type="button" class="mini" id="p-exemplo">Restaurar exemplo</button></div>
+</div>
+<p>Os dados ficam armazenados somente neste navegador. Ainda assim, não registre nomes de pessoas nem informações sigilosas.</p>
+
+<h2 id="priorizacao">Fase 3: matriz de priorização</h2>
+<p>Cada processo recebe nota 1, 3 ou 5 em sete critérios. As notas formam dois índices, impacto e viabilidade, que posicionam o processo na matriz.</p>
+<div class="rolar"><table><caption>Critérios e escala de pontuação</caption>
+<thead><tr><th scope="col">Critério</th><th scope="col" class="n">Peso</th><th scope="col">Nota 1</th><th scope="col">Nota 3</th><th scope="col">Nota 5</th></tr></thead>
+<tbody>
+<tr class="destaque"><th scope="row" colspan="5">Impacto</th></tr>
+<tr><th scope="row">Esforço mensal</th><td class="n">50%</td><td>Até 4 horas</td><td>Mais de 4 e até 12 horas</td><td>Mais de 12 horas</td></tr>
+<tr><th scope="row">Frequência</th><td class="n">25%</td><td>Anual ou eventual</td><td>Mensal</td><td>Semanal ou diária</td></tr>
+<tr><th scope="row">Erros e retrabalho</th><td class="n">25%</td><td>Raros</td><td>Ocasionais</td><td>Recorrentes</td></tr>
+<tr class="destaque"><th scope="row" colspan="5">Viabilidade</th></tr>
+<tr><th scope="row">Padronização</th><td class="n">30%</td><td>Varia a cada execução</td><td>Parcialmente definida</td><td>Procedimento documentado</td></tr>
+<tr><th scope="row">Verificabilidade</th><td class="n">30%</td><td>Não há como conferir</td><td>Exige especialista</td><td>Conferência objetiva</td></tr>
+<tr><th scope="row">Dados e insumos</th><td class="n">20%</td><td>Em papel ou dispersos</td><td>Digitais, sem padrão</td><td>Estruturados e acessíveis</td></tr>
+<tr><th scope="row">Conformidade</th><td class="n">20%</td><td>Uso vedado</td><td>Depende de autorização</td><td>Uso autorizado</td></tr>
+</tbody></table></div>
+<div class="nota"><p><strong>Critérios eliminatórios.</strong> Nota 1 em verificabilidade ou em conformidade impede a aplicação de IA, qualquer que seja a pontuação total.</p></div>
+<div class="painel" id="carteira">
+<figure><div id="c-matriz" class="grafico"></div><figcaption>Figura 4. Matriz de impacto e viabilidade. Processos e notas iniciais são ilustrativos.</figcaption></figure>
+<div class="rolar"><table id="c-tabela"><caption>Classificação dos processos</caption><thead><tr><th scope="col">Nº</th><th scope="col">Processo</th><th scope="col" class="n">Impacto</th><th scope="col" class="n">Viabilidade</th><th scope="col">Encaminhamento</th><th scope="col">Ações</th></tr></thead><tbody></tbody></table></div>
+<details id="c-edicao"><summary>Incluir ou editar processo</summary>
+<form id="c-form"><div class="campos">
+<label>Processo<input type="text" name="nome" maxlength="60" required placeholder="Verbo e objeto"></label>
+<label>Esforço mensal<select name="esf"><option value="1">1: até 4 horas</option><option value="3">3: mais de 4 e até 12 horas</option><option value="5">5: mais de 12 horas</option></select></label>
+<label>Frequência<select name="fre"><option value="1">1: anual ou eventual</option><option value="3">3: mensal</option><option value="5">5: semanal ou diária</option></select></label>
+<label>Erros e retrabalho<select name="err"><option value="1">1: raros</option><option value="3">3: ocasionais</option><option value="5">5: recorrentes</option></select></label>
+<label>Padronização<select name="pad"><option value="1">1: varia a cada execução</option><option value="3">3: parcialmente definida</option><option value="5">5: procedimento documentado</option></select></label>
+<label>Verificabilidade<select name="ver"><option value="1">1: não há como conferir</option><option value="3">3: exige especialista</option><option value="5">5: conferência objetiva</option></select></label>
+<label>Dados e insumos<select name="dad"><option value="1">1: em papel ou dispersos</option><option value="3">3: digitais, sem padrão</option><option value="5">5: estruturados e acessíveis</option></select></label>
+<label>Conformidade<select name="con"><option value="1">1: uso vedado</option><option value="3">3: depende de autorização</option><option value="5">5: uso autorizado</option></select></label>
+</div><div class="botoes"><button class="botao" type="submit">Incluir processo</button><button class="botao claro" type="button" id="c-cancelar" hidden>Cancelar edição</button></div></form></details>
+<div class="botoes"><button type="button" class="mini" id="c-csv">Baixar classificação (planilha)</button><button type="button" class="mini" id="c-limpar">Limpar lista</button><button type="button" class="mini" id="c-exemplo">Restaurar exemplo</button></div>
+</div>
+
+<h2 id="diagnostico">Fase 4: destinação de cada etapa</h2>
+<p>A análise é feita por etapa, e não pelo processo inteiro. As perguntas são aplicadas na ordem indicada; a primeira resposta conclusiva define a destinação. O modelador segue essa mesma sequência.</p>
+<figure>
+<ol class="arvore">
+<li><p>A etapa é necessária ao resultado?</p><i>Não</i><b class="pes">Eliminar</b></li>
+<li><p>Envolve julgamento, decisão ou verificação?</p><i>Sim</i><b class="pes">Manter com pessoa</b></li>
+<li><p>Existe procedimento padronizado?</p><i>Não</i><b class="pes">Padronizar antes</b></li>
+<li><p>O resultado pode ser verificado?</p><i>Não</i><b class="pes">Definir a forma de conferência</b></li>
+<li><p>Segue regra fixa?</p><i>Sim</i><b class="cod">Automatizar com código</b></li>
+<li><p>Contém dado pessoal ou sigiloso?</p><i>Sim</i><b class="pes">Tratar os dados antes</b></li>
+<li class="fim"><p>Trata-se de linguagem, com dado permitido e resultado verificável.</p><i></i><b class="ia">IA com validação humana</b></li>
+</ol>
+<figcaption>Figura 5. Sequência de decisão para a destinação das etapas.</figcaption>
+</figure>
+<p>Se o tempo previsto, incluída a validação, não for menor que o atual, a etapa permanece como está. Observe também as esperas: a IA reduz tempo de execução, mas não elimina filas de aprovação nem atrasos no recebimento de dados.</p>
+
+<h2 id="riscos">Riscos e controles</h2>
+<p>Todo processo redesenhado deve indicar os riscos relevantes, o controle correspondente e a evidência de que o controle foi executado.</p>
+<div class="rolar"><table>
+<thead><tr><th scope="col">Risco</th><th scope="col">Nível inicial</th><th scope="col">Controle</th><th scope="col">Evidência</th></tr></thead>
+<tbody>
+<tr><th scope="row">Exposição de dados pessoais ou sigilosos</th><td>Alto</td><td>Classificar os dados e usar somente ferramenta autorizada</td><td>Registro da autorização</td></tr>
+<tr><th scope="row">Informação falsa no produto final</th><td>Alto</td><td>Conferir números e referências na fonte</td><td>Lista de verificação assinada</td></tr>
+<tr><th scope="row">Erro de código não detectado</th><td>Alto</td><td>Testar com caso de resultado conhecido e com totais oficiais</td><td>Resultado dos testes</td></tr>
+<tr><th scope="row">Viés contra grupos ou territórios</th><td>Médio</td><td>Revisar generalizações e comparar resultados por grupo</td><td>Parecer do revisor</td></tr>
+<tr><th scope="row">Dependência da ferramenta</th><td>Médio</td><td>Manter procedimento alternativo documentado</td><td>Procedimento atualizado</td></tr>
+<tr><th scope="row">Perda de rastreabilidade</th><td>Médio</td><td>Guardar instruções, versões, código e dados de entrada</td><td>Pasta do processo</td></tr>
+</tbody></table></div>
+
+<h2 id="responsabilidades">Matriz de responsabilidades</h2>
+<p>R: executa. A: responde pelo resultado. C: é consultado. I: é informado. Cada atividade tem um único A. Em equipes pequenas, a mesma pessoa pode acumular papéis, desde que a revisão não seja feita por quem executou.</p>
+<div class="rolar"><table class="raci">
+<thead><tr><th scope="col">Atividade</th><th scope="col">Responsável pelo processo</th><th scope="col">Executor</th><th scope="col">Revisor técnico</th><th scope="col">TI</th><th scope="col">Encarregado de dados</th></tr></thead>
+<tbody>
+<tr><th scope="row">Inventariar e modelar</th><td>A</td><td>R</td><td>C</td><td>I</td><td>I</td></tr>
+<tr><th scope="row">Classificar os dados</th><td>A</td><td>R</td><td>I</td><td>C</td><td>C</td></tr>
+<tr><th scope="row">Autorizar a ferramenta</th><td>I</td><td>I</td><td>I</td><td>A, R</td><td>C</td></tr>
+<tr><th scope="row">Redesenhar o processo</th><td>A</td><td>R</td><td>C</td><td>C</td><td>C</td></tr>
+<tr><th scope="row">Executar o piloto</th><td>A</td><td>R</td><td>R</td><td>C</td><td>I</td></tr>
+<tr><th scope="row">Decidir sobre a adoção</th><td>A, R</td><td>C</td><td>C</td><td>I</td><td>I</td></tr>
+</tbody></table></div>
+
+<h2 id="piloto">Fase 6: piloto e indicadores</h2>
+<p>O piloto executa o processo atual e o redesenhado em paralelo, sobre os mesmos insumos. A linha de base deve ser medida antes do início; sem ela, não é possível demonstrar ganho.</p>
+<div class="rolar"><table><caption>Indicadores e critérios de aceite sugeridos</caption>
+<thead><tr><th scope="col">Indicador</th><th scope="col">Cálculo</th><th scope="col">Critério de aceite</th></tr></thead>
+<tbody>
+<tr><th scope="row">Trabalho humano</th><td>Minutos por execução, incluída a validação</td><td>Redução de ao menos 20%</td></tr>
+<tr><th scope="row">Prazo total</th><td>Dias entre o início e a entrega</td><td>Não aumentar</td></tr>
+<tr><th scope="row">Erros na revisão</th><td>Erros encontrados por execução</td><td>Igual ou inferior à linha de base</td></tr>
+<tr><th scope="row">Erros após a entrega</th><td>Correções posteriores à publicação</td><td>Nenhum aumento</td></tr>
+<tr><th scope="row">Conformidade</th><td>Execuções com registro completo ÷ total</td><td>100%</td></tr>
+</tbody></table></div>
+<p>Os limites são sugestões e devem ser fixados antes do piloto. Com poucas execuções, trate as diferenças como indício, e não como prova.</p>
+<figure>
+<div class="gantt" role="img" aria-label="Cronograma de 12 semanas. Inventário: semanas 1 e 2. Modelagem atual: 2 a 4. Priorização: 4. Diagnóstico: 5. Redesenho e autorização: 5 e 6. Piloto: 7 a 10. Avaliação: 11. Padronização: 12.">
+<span></span><div class="sem"><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i><i>10</i><i>11</i><i>12</i></div>
+<span>Inventário</span><div><b style="grid-column:1/3"></b></div>
+<span>Modelagem atual</span><div><b style="grid-column:2/5"></b></div>
+<span>Priorização</span><div><b style="grid-column:4/5"></b><em style="grid-column:5">D1</em></div>
+<span>Diagnóstico</span><div><b style="grid-column:5/6"></b></div>
+<span>Redesenho e autorização</span><div><b style="grid-column:5/7"></b><em style="grid-column:7">D2</em></div>
+<span>Piloto em paralelo</span><div><b style="grid-column:7/11"></b></div>
+<span>Avaliação</span><div><b style="grid-column:11/12"></b><em style="grid-column:12">D3</em></div>
+<span>Padronização</span><div><b style="grid-column:12/13"></b></div>
+</div>
+<figcaption>Figura 6. Cronograma de referência, em semanas.</figcaption>
+</figure>
+
+<h2 id="projeto">Termo de abertura do projeto</h2>
+<p>O termo consolida as decisões das fases anteriores em um documento curto, para aprovação no ponto D2. Os dados do modelador podem ser importados.</p>
+<form class="painel" id="ficha">
+<div class="botoes" style="margin-top:0"><button type="button" class="mini" id="f-importar">Importar do modelador</button></div>
+<div class="campos">
+<label>Processo<input type="text" name="processo"></label>
+<label>Responsável pelo processo<input type="text" name="resp" placeholder="Cargo ou função"></label>
+<label>Problema a resolver<textarea name="problema" rows="2">Esforço elevado em atividades repetitivas de coleta e cálculo</textarea></label>
+<label>Etapas com código<textarea name="codigo" rows="2"></textarea></label>
+<label>Etapas com IA<textarea name="ia" rows="2"></textarea></label>
+<label>Controles humanos<textarea name="controle" rows="2"></textarea></label>
+<label>Ferramenta e autorização<input type="text" name="ferramenta" placeholder="Nome, versão e autorização"></label>
+<label>Critério de interrupção<input type="text" name="parar" value="Erros na revisão acima da linha de base"></label>
+<label>Trabalho atual por execução (minutos)<input type="number" name="antes" min="0" step="any"></label>
+<label>Trabalho previsto por execução (minutos)<input type="number" name="depois" min="0" step="any"></label>
+<label>Execuções por mês<input type="number" name="vol" min="0" step="any"></label>
+<label>Horas de implantação<input type="number" name="implantar" min="0" step="any" value="12"></label>
+<label>Horas de manutenção por mês<input type="number" name="manter" min="0" step="any" value="1"></label>
 </div>
 <div id="ficha-conta" class="resultado" style="margin:1.2rem 0" aria-live="polite"></div>
 <div class="pedido" style="margin-bottom:0"><pre id="ficha-texto"></pre></div>
 </form>
-<h2 id="agenda">Do mapa à prática em 30 dias</h2>
-<div class="rolar"><table>
-<thead><tr><th scope="col">Quando</th><th scope="col">O que fazer</th><th scope="col">Tempo seu</th></tr></thead>
-<tbody>
-<tr><th scope="row">Dias 1 a 5</th><td>Anotar as tarefas e os minutos no fim de cada dia</td><td>5 min por dia</td></tr>
-<tr><th scope="row">Dia 6</th><td>Preencher o mapa e escolher <strong>uma</strong> tarefa</td><td>30 min</td></tr>
-<tr><th scope="row">Dias 7 a 10</th><td>Separar a tarefa em etapas e preencher a ficha</td><td>1 h</td></tr>
-<tr><th scope="row">Dias 11 a 20</th><td>Testar do jeito novo sem abandonar o antigo</td><td>O tempo da tarefa, em dobro</td></tr>
-<tr><th scope="row">Dias 21 a 29</th><td>Repetir só do jeito novo, cronometrando com revisão</td><td>O tempo da tarefa</td></tr>
-<tr><th scope="row">Dia 30</th><td>Comparar minutos e erros. Manter, ajustar ou abandonar</td><td>30 min</td></tr>
-</tbody></table></div>
-<p>Decida também para onde vão as horas que sobrarem. Sem um destino, elas somem em outras demandas. Reserve na agenda o tempo para a análise ou a leitura que você vem adiando.</p>
 </div></div>
+<script src="assets/mapa.js?v=4" defer></script>
 
 </main>
-<div class="caixa"><a class="proxima" href="previsoes.html"><span>A seguir: Previsões</span><strong>Exemplo guiado: prever indicadores com IA, decisão por decisão</strong></a></div>
+<div class="caixa"><a class="proxima" href="pratica.html"><span>A seguir: Aplicações</span><strong>Aplicações em atividades de pesquisa</strong></a></div>
 <footer class="rodape"><div class="caixa">
-<p><strong>IA na pesquisa</strong> é um projeto pessoal de <a href="https://igor-millis.github.io/pt/">Igor Millis</a>. O visual é inspirado no portal do <a href="https://ijsn.es.gov.br/">Instituto Jones dos Santos Neves</a>, mas o site é meu, não do Instituto.</p>
-<p><a href="fontes.html#declaracao">Como a IA foi usada neste site</a></p>
+<p><strong>Inteligência artificial aplicada à pesquisa</strong> é um projeto pessoal de <a href="https://igor-millis.github.io/pt/">Igor Millis</a>. O visual é inspirado no portal do <a href="https://ijsn.es.gov.br/">Instituto Jones dos Santos Neves</a>, sem vínculo com o Instituto.</p>
+<p><a href="fontes.html#declaracao">Declaração de uso de IA</a></p>
 </div></footer>
 </body>
 </html>

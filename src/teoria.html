@@ -1,63 +1,63 @@
-<div class="caixa abre"><h1>Como a IA funciona, só o que muda o seu trabalho</h1>
-<p>Você não precisa saber programar para usar bem. Precisa entender por que uma resposta bem escrita pode estar errada.</p></div>
+<div class="caixa abre"><h1>Fundamentos da IA generativa</h1>
+<p>Conceitos necessários para compreender o que a tecnologia faz, por que produz erros e como formular instruções adequadas.</p></div>
 <div class="caixa pagina">
 {{INDICE}}
 <div class="texto">
-<h2 id="como">Ela prevê a continuação do texto</h2>
-<p>Ferramentas como ChatGPT, Gemini, Copilot e Claude usam <strong>modelos de linguagem</strong>. O modelo aprendeu padrões em uma quantidade enorme de textos. Quando você escreve um pedido, ele monta a resposta pedaço por pedaço, escolhendo continuações prováveis.</p>
-<p>Isso explica as duas faces da ferramenta. Ela escreve bem porque aprendeu com muitos textos. E pode inventar um artigo, uma lei ou um número porque “provável” não quer dizer “verdadeiro”. O nome técnico dessa invenção é <strong>alucinação</strong>.</p>
-<p>Três consequências práticas:</p>
+<h2 id="como">Funcionamento</h2>
+<p>Ferramentas como ChatGPT, Gemini, Copilot e Claude utilizam <strong>modelos de linguagem</strong>, treinados para reconhecer padrões em grandes volumes de texto. A resposta é construída em sequência, com a escolha de continuações prováveis para a instrução recebida.</p>
+<p>Esse mecanismo explica a fluência do texto e também os erros: uma continuação provável não é necessariamente verdadeira. A produção de informação falsa com aparência de correta é chamada de <strong>alucinação</strong>.</p>
+<p>Há três consequências para a pesquisa:</p>
 <ul>
-<li><strong>O tom seguro não é prova.</strong> Resposta certa e resposta errada saem com a mesma confiança.</li>
-<li><strong>A mesma pergunta pode gerar respostas diferentes.</strong> Para reproduzir um resultado, guarde o código e os dados, não só a conversa.</li>
-<li><strong>Ela tende a concordar com você.</strong> “Meu método está bom, certo?” pede um elogio. “Quais são os três pontos mais fracos deste método?” pede uma análise.</li>
+<li><strong>A segurança do texto não é evidência.</strong> Respostas corretas e incorretas são apresentadas com o mesmo grau de confiança.</li>
+<li><strong>A resposta pode variar.</strong> A reprodutibilidade depende da guarda do código e dos dados, e não apenas da conversa.</li>
+<li><strong>Há tendência à concordância.</strong> Perguntas que sugerem a resposta favorecem a confirmação. Solicite os pontos fracos do método, e não a sua aprovação.</li>
 </ul>
-<h2 id="tipos">IA analítica e IA generativa fazem trabalhos diferentes</h2>
-<p>Separar as duas evita boa parte dos erros.</p>
+<h2 id="tipos">IA analítica e IA generativa</h2>
+<p>As duas categorias têm finalidades distintas, e a diferença orienta a escolha da ferramenta.</p>
 <div class="rolar"><table>
-<thead><tr><th scope="col"></th><th scope="col">IA analítica</th><th scope="col">IA generativa</th></tr></thead>
+<thead><tr><th scope="col">Aspecto</th><th scope="col">IA analítica</th><th scope="col">IA generativa</th></tr></thead>
 <tbody>
-<tr><th scope="row">Para que serve</th><td>Prever, classificar e estimar a partir de dados</td><td>Escrever, resumir, traduzir e ajudar com código</td></tr>
-<tr><th scope="row">Exemplo</th><td>Modelo de Holt para projetar matrículas</td><td>Rascunho da explicação do modelo</td></tr>
-<tr><th scope="row">Mesma entrada, mesma saída?</th><td>Sim, se o código e os dados forem fixos</td><td>Nem sempre</td></tr>
-<tr><th scope="row">Pode ser a fonte de um número?</th><td>Sim, com método documentado</td><td>Não. O número vem da base ou do código</td></tr>
+<tr><th scope="row">Finalidade</th><td>Prever, classificar e estimar a partir de dados</td><td>Redigir, resumir, traduzir e apoiar a programação</td></tr>
+<tr><th scope="row">Exemplo</th><td>Modelo de Holt para projetar matrículas</td><td>Minuta da explicação do modelo</td></tr>
+<tr><th scope="row">Repetição do resultado</th><td>Sim, com código e dados fixos</td><td>Não garantida</td></tr>
+<tr><th scope="row">Fonte de valores numéricos</th><td>Sim, com método documentado</td><td>Não. O valor deve vir da base ou do código</td></tr>
 </tbody></table></div>
-<div class="nota"><p><strong>A regra que mais uso:</strong> não peça o número à conversa. Peça o código que calcula o número, rode o código e confira o resultado. O código pode ser lido, testado e repetido.</p></div>
-<h2 id="fronteira">O que ela faz bem engana sobre o que ela faz mal</h2>
-<p>Pesquisadores de Harvard chamaram isso de “fronteira irregular”: duas tarefas que parecem igualmente difíceis podem ficar em lados opostos da capacidade da IA. Por isso vale testar cada tipo de tarefa em vez de confiar porque a anterior deu certo.</p>
+<div class="nota"><p><strong>Regra prática.</strong> Não solicite o número diretamente à IA generativa. Solicite o código que calcula o número, execute-o e verifique o resultado. O código pode ser lido, testado e repetido.</p></div>
+<h2 id="fronteira">Adequação por tipo de tarefa</h2>
+<p>Pesquisadores de Harvard denominam “fronteira irregular” o fato de tarefas de dificuldade aparentemente semelhante estarem em lados opostos da capacidade da IA. O bom desempenho em uma tarefa, portanto, não garante o desempenho na seguinte.</p>
 <div class="rolar"><table>
-<thead><tr><th scope="col">Costuma ir bem</th><th scope="col">Exige conferência pesada</th><th scope="col">Não delegue</th></tr></thead>
+<thead><tr><th scope="col">Uso adequado</th><th scope="col">Uso com verificação reforçada</th><th scope="col">Uso não recomendado</th></tr></thead>
 <tbody>
-<tr><td>Reescrever em linguagem simples</td><td>Resumir artigo longo</td><td>Decidir a conclusão do estudo</td></tr>
-<tr><td>Explicar um código ou fórmula</td><td>Escrever código de análise</td><td>Escolher o método sem justificativa sua</td></tr>
-<tr><td>Montar roteiro ou estrutura</td><td>Classificar respostas abertas</td><td>Atribuir causa a uma variação</td></tr>
-<tr><td>Apontar trechos confusos</td><td>Indicar referências</td><td>Avaliar projeto ou artigo de terceiros</td></tr>
+<tr><td>Simplificar a linguagem de um texto</td><td>Resumir artigo extenso</td><td>Definir a conclusão do estudo</td></tr>
+<tr><td>Explicar código ou fórmula</td><td>Escrever código de análise</td><td>Escolher o método sem justificativa do pesquisador</td></tr>
+<tr><td>Propor estrutura de documento</td><td>Classificar respostas abertas</td><td>Atribuir causa a uma variação</td></tr>
+<tr><td>Identificar trechos pouco claros</td><td>Indicar referências</td><td>Avaliar projeto ou artigo de terceiros</td></tr>
 </tbody></table></div>
-<h2 id="pedir">Um bom pedido tem cinco partes</h2>
-<p>Pense em orientar alguém competente que chegou hoje e não conhece o projeto. Faltou contexto, a pessoa adivinha. Com a IA é igual.</p>
+<h2 id="pedir">Elementos de uma instrução</h2>
+<p>Uma instrução completa contém cinco elementos. A ausência de um deles leva a ferramenta a preencher a lacuna com suposições.</p>
 <ol>
-<li><strong>Contexto:</strong> quem vai ler e para que serve.</li>
-<li><strong>Tarefa:</strong> um verbo claro. Reescreva, compare, liste, programe.</li>
-<li><strong>Material:</strong> o texto, a tabela ou a descrição das colunas.</li>
-<li><strong>Limites:</strong> o que não pode mudar, inventar ou concluir.</li>
-<li><strong>Formato:</strong> tabela, tópicos, tamanho, idioma.</li>
+<li><strong>Contexto:</strong> público e finalidade.</li>
+<li><strong>Tarefa:</strong> ação definida por um verbo, como reescrever, comparar, listar ou programar.</li>
+<li><strong>Material:</strong> texto, tabela ou descrição das variáveis.</li>
+<li><strong>Limites:</strong> o que não pode ser alterado, acrescentado ou concluído.</li>
+<li><strong>Formato:</strong> estrutura, extensão e idioma da resposta.</li>
 </ol>
 <div class="rolar"><table>
-<thead><tr><th scope="col">Pedido fraco</th><th scope="col">Pedido que funciona</th></tr></thead>
+<thead><tr><th scope="col">Instrução insuficiente</th><th scope="col">Instrução adequada</th></tr></thead>
 <tbody>
-<tr><td>Analise esses dados.</td><td>Esta tabela tem matrículas por município, de 2018 a 2025. Liste os cinco municípios com maior variação percentual entre o primeiro e o último ano. Mostre a conta. Não explique causas.</td></tr>
-<tr><td>Melhore meu texto.</td><td>Encurte este parágrafo para até 80 palavras, para gestores que não são da área. Mantenha números e ressalvas.</td></tr>
+<tr><td>Analise esses dados.</td><td>A tabela contém matrículas por município, de 2018 a 2025. Liste os cinco municípios com maior variação percentual entre o primeiro e o último ano. Apresente o cálculo. Não explique causas.</td></tr>
+<tr><td>Melhore meu texto.</td><td>Reduza o parágrafo a até 80 palavras, para gestores que não são da área. Mantenha números e ressalvas.</td></tr>
 </tbody></table></div>
-<p>Um exemplo do resultado esperado vale mais do que três linhas de instrução. Se você tem uma nota técnica pública que considera bem escrita, mostre-a como modelo.</p>
-<h2 id="ciclo">Trabalhe em ciclos curtos</h2>
-<p>Pedidos enormes geram erros difíceis de localizar. Divida assim:</p>
+<p>A inclusão de um exemplo do resultado esperado, como uma nota técnica já publicada, melhora a aderência ao formato desejado.</p>
+<h2 id="ciclo">Execução em ciclos</h2>
+<p>Instruções muito extensas dificultam a localização de erros. Recomenda-se dividir o trabalho em quatro etapas:</p>
 <ol>
-<li><strong>Planejar:</strong> peça um plano antes da execução e corrija o plano.</li>
-<li><strong>Executar uma parte:</strong> uma tabela, uma seção, um município.</li>
-<li><strong>Conferir:</strong> compare com a fonte ou com uma conta feita por você.</li>
-<li><strong>Ampliar:</strong> só então aplique ao restante.</li>
+<li><strong>Planejar:</strong> solicitar o plano antes da execução e corrigi-lo.</li>
+<li><strong>Executar uma parte:</strong> uma tabela, uma seção ou um município.</li>
+<li><strong>Verificar:</strong> comparar com a fonte ou com um cálculo independente.</li>
+<li><strong>Ampliar:</strong> aplicar ao restante somente após a verificação.</li>
 </ol>
-<h2 id="autonomia">Quanto mais autonomia, mais pontos de parada</h2>
-<p>Há ferramentas que só conversam e há <strong>agentes</strong>, que abrem arquivos, escrevem código e executam várias etapas. O agente economiza mais tempo e pode errar em mais lugares antes de você perceber.</p>
-<p>As diretrizes europeias para pesquisa recomendam definir pontos de verificação e deixar as decisões de método com o pesquisador. Na prática: trabalhe em cópias dos arquivos, peça o plano antes, aprove cada etapa que muda o método e mantenha os originais intactos.</p>
+<h2 id="autonomia">Autonomia e supervisão</h2>
+<p>Além das ferramentas de conversa, existem <strong>agentes</strong>, que acessam arquivos, escrevem código e executam várias etapas. A maior autonomia reduz o esforço operacional e amplia o número de pontos em que um erro pode passar despercebido.</p>
+<p>As diretrizes europeias para pesquisa recomendam definir pontos de verificação e manter as decisões de método com o pesquisador. Na prática: trabalhar com cópias dos arquivos, aprovar o plano, autorizar cada etapa que altere o método e preservar os originais.</p>
 </div></div>

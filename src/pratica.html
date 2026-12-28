@@ -1,25 +1,25 @@
-<div class="caixa abre"><h1>Oito tarefas de pesquisa, com pedido pronto e conferência</h1>
-<p>Todos os exemplos usam dados públicos ou fictícios. Troque o que está entre colchetes e use uma ferramenta permitida onde você trabalha.</p></div>
+<div class="caixa abre"><h1>Aplicações em atividades de pesquisa</h1>
+<p>Instruções adaptáveis para oito atividades, cada uma com o respectivo procedimento de verificação. Utilize dados públicos e ferramenta autorizada.</p></div>
 <div class="caixa pagina">
 {{INDICE}}
 <div class="texto">
-<h2 id="tarefas">Tarefas para copiar e adaptar</h2>
-<details open><summary>1. Passar um texto técnico para linguagem simples</summary>
+<h2 id="tarefas">Instruções por atividade</h2>
+<details open><summary>1. Adaptar texto técnico para linguagem simples</summary>
 <div class="pedido"><pre>Reescreva o texto abaixo para um gestor que não é estatístico.
 Mantenha todos os números, unidades, anos e ressalvas.
 Explique cada termo técnico na primeira vez em que aparecer.
 No fim, liste as ressalvas do original e diga em que frase cada uma ficou.
 
 Texto: [trecho de estudo publicado]</pre></div>
-<p><strong>Como conferir:</strong> marque números e ressalvas no original e procure cada um na nova versão.</p></details>
-<details><summary>2. Montar o roteiro de uma nota técnica</summary>
+<p><strong>Verificação:</strong> assinalar números e ressalvas no original e localizar cada um na nova versão.</p></details>
+<details><summary>2. Estruturar uma nota técnica</summary>
 <div class="pedido"><pre>Vou escrever uma nota técnica de 4 páginas sobre [tema] para [público].
 A pergunta que ela responde é: [pergunta].
 Os achados que já confirmei são: [lista].
 Proponha a ordem das seções e, para cada uma, a pergunta que ela responde.
 Aponte que evidência ainda falta. Não escreva o texto e não crie achados.</pre></div>
-<p><strong>Como conferir:</strong> todo achado do roteiro precisa existir na sua lista. Se apareceu um novo, apague.</p></details>
-<details><summary>3. Limpar uma base pública com código</summary>
+<p><strong>Verificação:</strong> confirmar que todos os achados do roteiro constam da lista fornecida e excluir os que não constarem.</p></details>
+<details><summary>3. Tratar uma base pública com código</summary>
 <div class="pedido"><pre>Escreva um script em [R ou Python] para ler o arquivo [nome].csv, separado por ponto e vírgula.
 Colunas: [nomes e o que significam].
 O script deve:
@@ -27,8 +27,8 @@ O script deve:
 - somar matrículas por município e ano;
 - parar com uma mensagem se houver município repetido no mesmo ano, código vazio ou total diferente da soma das linhas.
 Comente cada etapa e não altere o arquivo original.</pre></div>
-<p><strong>Como conferir:</strong> some um município à mão e compare. Confira também se o resultado tem 78 municípios e se o total bate com a publicação oficial.</p></details>
-<details><summary>4. Entender um script herdado</summary>
+<p><strong>Verificação:</strong> calcular um município de forma independente e comparar. Confirmar também a presença dos 78 municípios e a igualdade entre o total e a publicação oficial.</p></details>
+<details><summary>4. Documentar um código existente</summary>
 <div class="pedido"><pre>Explique este script para quem vai mantê-lo a partir de hoje.
 1. Diga em um parágrafo o que entra e o que sai.
 2. Descreva cada bloco.
@@ -37,33 +37,33 @@ Comente cada etapa e não altere o arquivo original.</pre></div>
 Separe o que está no código do que é suposição sua.
 
 [código sem senhas nem caminhos internos]</pre></div>
-<p><strong>Como conferir:</strong> rode com uma amostra pequena e veja se cada bloco faz o que a explicação diz.</p></details>
-<details><summary>5. Fazer a primeira leitura de um artigo</summary>
+<p><strong>Verificação:</strong> executar o código com uma amostra e confirmar se cada bloco corresponde à explicação.</p></details>
+<details><summary>5. Elaborar o fichamento inicial de um artigo</summary>
 <div class="pedido"><pre>Com base apenas no PDF anexado, preencha uma tabela com: pergunta, dados, período, método, resultado principal e limitações declaradas pelos autores.
 Para cada item, informe a página e copie uma frase curta que o sustente.
 Se a informação não estiver no artigo, escreva "não informado".</pre></div>
-<p><strong>Como conferir:</strong> abra as páginas citadas. O resumo ajuda a decidir se vale ler, mas não substitui a leitura do que você vai citar.</p></details>
+<p><strong>Verificação:</strong> consultar as páginas indicadas. O fichamento apoia a triagem, mas não substitui a leitura dos trabalhos que serão citados.</p></details>
 <details><summary>6. Padronizar nomes de municípios</summary>
 <div class="pedido"><pre>Tenho duas tabelas com nomes de municípios escritos de formas diferentes.
 Escreva um código que remova acentos e espaços extras e junte as tabelas.
 Não corrija por semelhança automaticamente: gere uma lista dos nomes sem par para eu decidir.
 Depois da junção, use o código IBGE de 7 dígitos como chave.</pre></div>
-<p><strong>Como conferir:</strong> resolva você a lista dos sem par. Junção “por semelhança” pode trocar um município por outro sem avisar.</p></details>
-<details><summary>7. Organizar respostas abertas</summary>
+<p><strong>Verificação:</strong> decidir manualmente os casos sem correspondência. A junção por semelhança pode associar municípios distintos sem emitir alerta.</p></details>
+<details><summary>7. Categorizar respostas abertas</summary>
 <div class="pedido"><pre>Vou colar 30 respostas já anonimizadas de uma consulta.
 Proponha até 8 categorias, com definição e um exemplo de cada.
 Não classifique ainda. Aponte respostas que caberiam em mais de uma categoria.</pre></div>
-<p><strong>Como conferir:</strong> ajuste as categorias, classifique uma amostra à mão e só depois compare com a classificação da IA. Registre a taxa de concordância no método.</p></details>
-<details><summary>8. Receber críticas antes do parecerista</summary>
+<p><strong>Verificação:</strong> ajustar as categorias, classificar uma amostra manualmente e comparar com a classificação da IA. Registrar a taxa de concordância na descrição do método.</p></details>
+<details><summary>8. Submeter o método a uma revisão crítica</summary>
 <div class="pedido"><pre>Aja como um parecerista exigente da área de [área].
 Leia a seção de método abaixo e aponte as cinco objeções mais fortes.
 Para cada uma, diga que teste ou informação responderia à objeção.
 Não elogie e não reescreva o texto.
 
-[seu próprio texto, se a ferramenta for autorizada para ele]</pre></div>
-<p><strong>Como conferir:</strong> algumas objeções não farão sentido. Decida quais procedem. Nunca envie trabalho inédito de outra pessoa.</p></details>
-<h2 id="montar">Monte o seu pedido</h2>
-<p>Preencha os campos e copie o resultado. Nada do que você digita sai do seu navegador.</p>
+[texto de autoria própria, em ferramenta autorizada]</pre></div>
+<p><strong>Verificação:</strong> avaliar quais objeções são procedentes. Não submeter trabalho inédito de terceiros.</p></details>
+<h2 id="montar">Elaboração de instrução</h2>
+<p>Preencha os cinco elementos e copie a instrução resultante. O conteúdo digitado permanece no navegador.</p>
 <form class="painel" id="montador">
 <div class="campos">
 <label>Contexto<textarea name="contexto" rows="3">Boletim sobre educação para gestores municipais que não são estatísticos.</textarea></label>
@@ -72,35 +72,34 @@ Não elogie e não reescreva o texto.
 <label>Limites<textarea name="limites" rows="3">Use só números da tabela. Não explique causas.</textarea></label>
 <label>Formato<textarea name="formato" rows="3">Lista com três frases de até 25 palavras.</textarea></label>
 </div>
-<p style="margin-top:1rem"><label><input type="checkbox" id="duvida" checked> Pedir que a IA pergunte quando faltar informação</label></p>
+<p style="margin-top:1rem"><label><input type="checkbox" id="duvida" checked> Solicitar que a ferramenta pergunte quando faltar informação</label></p>
 <div class="pedido" style="margin-bottom:0" aria-live="polite"><pre id="pedido-montado"></pre></div>
 </form>
-<h2 id="erro">Ache o erro: a habilidade que mais importa</h2>
-<p>A IA recebeu a tabela e escreveu as cinco frases abaixo. Confira cada uma antes de clicar para ver a resposta.</p>
+<h2 id="erro">Exercício de verificação</h2>
+<p>As cinco afirmações abaixo simulam um texto gerado por IA a partir da tabela. Avalie cada uma e selecione-a para consultar a resposta.</p>
 <div class="painel">
 <div class="rolar" style="margin-top:0"><table><caption>Matrículas em três municípios fictícios</caption>
 <thead><tr><th scope="col">Município</th><th scope="col" class="n">2024</th><th scope="col" class="n">2025</th></tr></thead>
 <tbody><tr><td>A</td><td class="n">12.400</td><td class="n">13.020</td></tr><tr><td>B</td><td class="n">8.000</td><td class="n">7.600</td></tr><tr><td>C</td><td class="n">3.200</td><td class="n">3.360</td></tr><tr class="destaque"><td>&nbsp;Total</td><td class="n">23.600</td><td class="n">23.980</td></tr></tbody></table></div>
 <ul class="frases">
 <li><button type="button" aria-pressed="false" data-ok="1" data-por="Os dois totais estão na tabela.">As matrículas passaram de 23.600 para 23.980.</button></li>
-<li><button type="button" aria-pressed="false" data-ok="0" data-por="Conta errada: 380 ÷ 23.600 = 1,6%. Percentual em texto gerado se confere na calculadora.">Isso representa um aumento de 3,2%.</button></li>
+<li><button type="button" aria-pressed="false" data-ok="0" data-por="Conta errada: 380 ÷ 23.600 = 1,6%. Percentuais em texto gerado devem ser recalculados.">Isso representa um aumento de 3,2%.</button></li>
 <li><button type="button" aria-pressed="false" data-ok="1" data-por="São 400 a menos sobre 8.000, ou 5,0%.">O município B foi o único a registrar queda, de 5,0%.</button></li>
 <li><button type="button" aria-pressed="false" data-ok="0" data-por="Leitura errada: A e C cresceram os mesmos 5,0%. A teve o maior aumento em número de alunos.">O município A teve o maior crescimento percentual.</button></li>
-<li><button type="button" aria-pressed="false" data-ok="0" data-por="Causa inventada: a tabela não diz nada sobre migração. É o erro mais perigoso, porque parece análise.">A queda em B se deve à mudança de famílias para o município A.</button></li>
+<li><button type="button" aria-pressed="false" data-ok="0" data-por="Causa inventada: a tabela não diz nada sobre migração. É um erro grave, pois tem aparência de análise.">A queda em B se deve à mudança de famílias para o município A.</button></li>
 </ul>
-<p id="placar" aria-live="polite" style="margin:0;font-weight:600">0 de 5 frases conferidas.</p>
+<p id="placar" aria-live="polite" style="margin:0;font-weight:600">0 de 5 afirmações avaliadas.</p>
 </div>
-<h2 id="tempo">A IA está mesmo poupando tempo?</h2>
-<p>Conte também o tempo de pedir, ajustar e revisar. Os valores iniciais são só um exemplo: troque pelos seus.</p>
+<h2 id="tempo">Estimativa de ganho por atividade</h2>
+<p>O cálculo deve incluir o tempo de instrução, ajuste e revisão. Os valores iniciais são ilustrativos.</p>
 <form class="painel" id="calculadora">
 <div class="campos">
-<label>Minutos do jeito habitual<input type="number" name="antes" min="0" value="90"></label>
-<label>Minutos pedindo e ajustando<input type="number" name="pedido" min="0" value="20"></label>
-<label>Minutos revisando<input type="number" name="revisao" min="0" value="25"></label>
-<label>Vezes por mês<input type="number" name="vezes" min="0" value="4"></label>
+<label>Procedimento atual (minutos)<input type="number" name="antes" min="0" value="90"></label>
+<label>Instrução e ajustes (minutos)<input type="number" name="pedido" min="0" value="20"></label>
+<label>Revisão (minutos)<input type="number" name="revisao" min="0" value="25"></label>
+<label>Execuções por mês<input type="number" name="vezes" min="0" value="4"></label>
 </div>
 <div id="calc-saida" class="resultado" style="margin-top:1.2rem" aria-live="polite"></div>
 </form>
-<p>Para comparar várias tarefas de uma vez, use o <a href="mapa.html#mapa">mapa da rotina</a>.</p>
-<p>Uma tarefa boa para começar é frequente, fácil de conferir e feita com dado público. Se o processo muda a cada vez, padronize antes. IA em cima de processo bagunçado só produz bagunça mais rápido.</p>
+<p>Para analisar um processo completo ou comparar vários processos, utilize o <a href="mapa.html#modelagem">modelador</a> e a <a href="mapa.html#priorizacao">matriz de priorização</a>.</p>
 </div></div>

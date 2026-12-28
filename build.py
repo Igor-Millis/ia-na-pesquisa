@@ -5,14 +5,14 @@ from pathlib import Path
 RAIZ = Path(__file__).parent
 BASE = "https://igor-millis.github.io/ia-na-pesquisa/"
 PAGINAS = [
-    ("index", "Apresentação", "IA na pesquisa: guia prático para começar", "Guia pessoal de Igor Millis sobre IA na pesquisa: teoria curta, exemplos para copiar e um exemplo guiado de previsão."),
-    ("teoria", "Teoria", "Como a IA generativa funciona e onde ela erra", "O essencial sobre modelos de linguagem para quem faz pesquisa: como geram texto, por que inventam e como pedir bem."),
-    ("pratica", "Prática", "Oito tarefas de pesquisa com IA, com pedido pronto e conferência", "Pedidos prontos para copiar, forma de conferir cada resultado, um exercício de revisão e uma calculadora de tempo."),
-    ("mapa", "Mapeie sua rotina", "Mapeie sua rotina e descubra onde estão as horas", "Ferramenta para listar suas tarefas, ver onde a IA ou o código poupam tempo e montar um plano de 30 dias."),
-    ("previsoes", "Previsões", "Exemplo guiado: prever indicadores com IA, decisão por decisão", "Como conduzir a IA em uma previsão de indicadores, com dados fictícios, código aberto e simulador do método de Holt."),
-    ("regras", "Cuidados", "Os cuidados que evitam problema", "Teste rápido antes de usar IA, erros comuns, como declarar o uso e o que dizem as normas."),
-    ("comunicar", "Como ensinar", "Como apresentar IA a quem nunca usou", "Roteiro de oficina, respostas às dúvidas mais comuns e plano de quatro semanas para uma equipe começar."),
-    ("fontes", "Fontes", "Fontes, glossário e autoria", "Documentos consultados, termos explicados e declaração de uso de IA neste site."),
+    ("index", "Apresentação", "Inteligência artificial aplicada à pesquisa", "Guia de Igor Millis para mapear processos de pesquisa, aplicar IA com controle e medir o resultado."),
+    ("teoria", "Fundamentos", "Fundamentos da IA generativa", "Funcionamento, limites e formulação de instruções para uso de IA generativa em pesquisa."),
+    ("mapa", "Mapeamento", "Mapeamento de processos para aplicação de IA", "Método em seis fases, com fluxogramas, matriz de priorização, riscos, responsabilidades e indicadores."),
+    ("pratica", "Aplicações", "Aplicações em atividades de pesquisa", "Instruções adaptáveis para oito atividades de pesquisa, com procedimento de verificação."),
+    ("previsoes", "Caso didático", "Caso didático: previsão de indicadores com apoio de IA", "Condução de uma previsão de indicadores com IA, com dados fictícios, código aberto e simulador."),
+    ("regras", "Conformidade", "Conformidade e uso responsável", "Avaliação prévia de uso, riscos, modelos de declaração e síntese das normas aplicáveis."),
+    ("comunicar", "Capacitação", "Capacitação de equipes", "Roteiro de oficina, dúvidas frequentes e plano de adoção de IA em quatro semanas."),
+    ("fontes", "Referências", "Referências, glossário e autoria", "Documentos consultados, glossário e declaração de uso de IA."),
 ]
 
 MODELO = """<!DOCTYPE html>
@@ -33,13 +33,13 @@ MODELO = """<!DOCTYPE html>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap">
-<link rel="stylesheet" href="assets/estilo.css?v=3">
-<script src="assets/site.js?v=3" defer></script>
+<link rel="stylesheet" href="assets/estilo.css?v=4">
+<script src="assets/site.js?v=4" defer></script>
 </head>
 <body>
 <a class="pular" href="#conteudo">Ir para o conteúdo</a>
 <div class="barra"><div class="caixa">
-<div class="pessoal"><a href="https://igor-millis.github.io/pt/">Meu portfólio</a><a href="https://github.com/Igor-Millis">GitHub</a><a href="https://www.linkedin.com/in/igor-millis-3aa9551a6/">LinkedIn</a></div>
+<div class="pessoal"><a href="https://igor-millis.github.io/pt/">Portfólio</a><a href="https://github.com/Igor-Millis">GitHub</a><a href="https://www.linkedin.com/in/igor-millis-3aa9551a6/">LinkedIn</a></div>
 <div class="acesso" role="group" aria-label="Acessibilidade">
 <button type="button" data-contraste aria-pressed="false">Contraste</button>
 <button type="button" data-fonte="-1" aria-label="Diminuir texto">A-</button>
@@ -47,8 +47,8 @@ MODELO = """<!DOCTYPE html>
 <button type="button" data-fonte="1" aria-label="Aumentar texto">A+</button>
 </div></div></div>
 <header class="topo"><div class="caixa">
-<a class="marca" href="./"><strong>IGOR MILLIS</strong><span>IA NA PESQUISA<br>GUIA PRÁTICO</span></a>
-<p class="lema">Um guia pessoal de IA<br>para quem trabalha com pesquisa</p>
+<a class="marca" href="./"><strong>IGOR MILLIS</strong><span>INTELIGÊNCIA ARTIFICIAL<br>APLICADA À PESQUISA</span></a>
+<p class="lema">Projeto pessoal<br>Método, aplicação e avaliação</p>
 </div></header>
 <nav class="menu" aria-label="Principal"><div class="caixa">{menu}</div></nav>
 <main id="conteudo">
@@ -56,8 +56,8 @@ MODELO = """<!DOCTYPE html>
 </main>
 {proxima}
 <footer class="rodape"><div class="caixa">
-<p><strong>IA na pesquisa</strong> é um projeto pessoal de <a href="https://igor-millis.github.io/pt/">Igor Millis</a>. O visual é inspirado no portal do <a href="https://ijsn.es.gov.br/">Instituto Jones dos Santos Neves</a>, mas o site é meu, não do Instituto.</p>
-<p><a href="fontes.html#declaracao">Como a IA foi usada neste site</a></p>
+<p><strong>Inteligência artificial aplicada à pesquisa</strong> é um projeto pessoal de <a href="https://igor-millis.github.io/pt/">Igor Millis</a>. O visual é inspirado no portal do <a href="https://ijsn.es.gov.br/">Instituto Jones dos Santos Neves</a>, sem vínculo com o Instituto.</p>
+<p><a href="fontes.html#declaracao">Declaração de uso de IA</a></p>
 </div></footer>
 </body>
 </html>

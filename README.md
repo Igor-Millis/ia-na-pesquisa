@@ -1,6 +1,6 @@
-# IA na pesquisa
+# Inteligência artificial aplicada à pesquisa
 
-Guia pessoal de Igor Millis sobre o uso de IA na pesquisa: teoria, exemplos práticos, um exemplo guiado de previsão com dados fictícios, regras de uso e roteiro de oficina.
+Guia de Igor Millis: fundamentos, mapeamento de processos (fluxogramas, matriz de priorização e termo de abertura), aplicações, caso didático com dados fictícios, conformidade e capacitação.
 
 Projeto pessoal. O visual é inspirado no portal do Instituto Jones dos Santos Neves, mas o site não é do Instituto.
 
