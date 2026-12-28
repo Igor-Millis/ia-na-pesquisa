@@ -1,0 +1,64 @@
+<div class="caixa abre"><h1>O que pode, o que não pode e como declarar</h1>
+<p>As regras cabem em uma página. Conhecê-las antes evita expor dados e ter de refazer trabalho.</p></div>
+<div class="caixa pagina">
+{{INDICE}}
+<div class="texto">
+<h2 id="teste">Posso usar IA nesta tarefa?</h2>
+<form class="painel" id="semaforo">
+<fieldset><legend>Que dado vai entrar na ferramenta?</legend><div class="opcoes">
+<label><input type="radio" name="dado" value="publico"> Já publicado ou fictício</label>
+<label><input type="radio" name="dado" value="interno"> Interno ou ainda não publicado</label>
+<label><input type="radio" name="dado" value="pessoal"> Pessoal ou sigiloso</label></div></fieldset>
+<fieldset><legend>Que ferramenta é?</legend><div class="opcoes">
+<label><input type="radio" name="ferramenta" value="ok"> Homologada pela STD</label>
+<label><input type="radio" name="ferramenta" value="naosei"> Não sei</label>
+<label><input type="radio" name="ferramenta" value="pessoal"> Minha conta pessoal ou versão gratuita</label></div></fieldset>
+<fieldset><legend>Alguém da equipe consegue conferir o resultado?</legend><div class="opcoes">
+<label><input type="radio" name="conferir" value="sim"> Sim</label>
+<label><input type="radio" name="conferir" value="nao"> Não</label></div></fieldset>
+<div id="sem-saida" class="resultado" aria-live="polite"><p>Responda às três perguntas para ver a orientação.</p></div>
+</form>
+<p>É uma orientação de estudo. Em caso de dúvida, vale a resposta do gestor de TI ou do encarregado de dados do órgão.</p>
+<h2 id="estado">Governo do Espírito Santo: ferramenta homologada</h2>
+<p>O <a href="https://seg.es.gov.br/media/03-manual-de-implementacao-de-ia-no-ambito-do-governo-do-es-v1-1-1.pdf">Manual de Utilização e Governança de Inteligência Artificial</a> (versão 1.1, de maio de 2026) se declara obrigatório para o Poder Executivo estadual. Para quem faz pesquisa, o essencial é:</p>
+<div class="rolar"><table>
+<thead><tr><th scope="col">Regra</th><th scope="col">No dia a dia</th><th scope="col">Item</th></tr></thead>
+<tbody>
+<tr><td>Nenhuma ferramenta sem homologação da STD, nem gratuita nem feita internamente</td><td>Pergunte ao gestor de TI quais estão autorizadas</td><td>2.1</td></tr>
+<tr><td>Conta pessoal não processa documento, minuta ou dado governamental</td><td>Não cole planilha do órgão no seu ChatGPT, Gemini ou Claude</td><td>2.1</td></tr>
+<tr><td>Automações que enviam dados para fora precisam de autorização</td><td>Vale para n8n, Zapier e similares</td><td>2.1</td></tr>
+<tr><td>Padronizar antes de automatizar</td><td>Mapeie o processo antes de pedir uma solução de IA</td><td>1</td></tr>
+<tr><td>IA generativa não é fonte primária de cálculo complexo</td><td>O número vem do método e do código revisado</td><td>5</td></tr>
+<tr><td>Nenhum ato baseado só em saída de IA</td><td>Quem assina revisa e responde</td><td>6.2</td></tr>
+<tr><td>Não citar IA como fonte</td><td>“Fonte: Copilot” não vale. Cite o documento original</td><td>6.2</td></tr>
+<tr><td>Declarar o uso</td><td>É responsabilidade do servidor usuário</td><td>7</td></tr>
+</tbody></table></div>
+<div class="nota alerta"><p><strong>Dado público também conta.</strong> A exigência de homologação é sobre a ferramenta, não só sobre o dado. Usar uma base aberta não libera uma ferramenta não autorizada no trabalho do órgão.</p></div>
+<h2 id="cnpq">CNPq: declarar a ferramenta e a finalidade</h2>
+<p>A <a href="https://ppgec.ufc.br/wp-content/uploads/2026/04/portaria-cnpq.pdf">Portaria nº 2.664, de 6 de março de 2026</a>, vale para a atividade científica apoiada pelo CNPq. Ela pede a declaração do uso de IA generativa em qualquer fase da pesquisa, com a ferramenta e a finalidade. Também proíbe:</p>
+<ul><li>apresentar conteúdo gerado por IA como se fosse de autoria humana;</li><li>colocar projeto de pesquisa de outra pessoa em ferramenta de IA para fazer parecer.</li></ul>
+<p>Os autores respondem por todo o conteúdo final, inclusive por plágio ou imprecisão que a IA tenha gerado.</p>
+<h2 id="outras">Outras referências úteis</h2>
+<ul>
+<li><strong>Governo federal:</strong> os <a href="https://www.gov.br/governodigital/pt-br/infraestrutura-nacional-de-dados/inteligencia-artificial/guias-de-ia">guias do MGI para servidores</a> tratam de boas práticas, pedidos e cenários de uso. São voltados à administração federal, mas ajudam qualquer equipe.</li>
+<li><strong>Comissão Europeia:</strong> as <a href="https://research-and-innovation.ec.europa.eu/document/2b6cf7e5-36ac-41cb-aab5-0d32050143dc_en">diretrizes para IA generativa em pesquisa</a> (4ª versão, outubro de 2026) recomendam declarar o uso substancial e explicar como o resultado foi verificado.</li>
+<li><strong>LGPD:</strong> dado pessoal continua protegido dentro de um pedido à IA. Trocar o nome por iniciais pode não bastar para anonimizar.</li>
+<li><strong>Marco legal da IA:</strong> o PL 2338/2023 foi aprovado no Senado em dezembro de 2024 e estava em tramitação na Câmara quando este guia foi escrito. Confira a situação atual no site da Câmara.</li>
+</ul>
+<h2 id="riscos">Cinco erros comuns e como se proteger</h2>
+<div class="rolar"><table>
+<thead><tr><th scope="col">Erro</th><th scope="col">Proteção</th></tr></thead>
+<tbody>
+<tr><th scope="row">Referência que não existe</th><td>Abra o artigo ou a norma. Sem documento, sem citação</td></tr>
+<tr><th scope="row">Número trocado</th><td>Compare com a tabela de origem e refaça os percentuais</td></tr>
+<tr><th scope="row">Causa sem evidência</th><td>Pergunte “onde isso está nos dados?” e corte se não estiver</td></tr>
+<tr><th scope="row">Viés contra grupos ou territórios</th><td>Leia procurando generalizações e verifique quem ficou de fora</td></tr>
+<tr><th scope="row">Instrução escondida em arquivo de terceiros</th><td>Trate documento recebido como material de análise e confirme antes de qualquer ação automática</td></tr>
+</tbody></table></div>
+<h2 id="declarar">Modelos de declaração</h2>
+<p>Diga qual ferramenta, para quê e como você verificou. Só declare a verificação que realmente aconteceu.</p>
+<h3>Apoio à redação</h3>
+<div class="pedido"><pre>A ferramenta [nome e versão] foi usada em [mês/ano] para revisar a clareza do texto. Os números, as referências e as conclusões foram conferidos pelos autores, que respondem pelo conteúdo.</pre></div>
+<h3>Apoio à análise</h3>
+<div class="pedido"><pre>A ferramenta [nome e versão] foi usada em [mês/ano] para escrever o código de [etapa]. A escolha do método foi dos autores. O código foi verificado por [teste realizado] e está disponível em [local].</pre></div>
+</div></div>

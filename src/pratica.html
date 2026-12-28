@@ -1,0 +1,105 @@
+<div class="caixa abre"><h1>Oito tarefas de pesquisa, com pedido pronto e conferência</h1>
+<p>Todos os exemplos usam dados públicos ou fictícios. Troque o que está entre colchetes e use apenas ferramenta autorizada pelo órgão.</p></div>
+<div class="caixa pagina">
+{{INDICE}}
+<div class="texto">
+<h2 id="tarefas">Tarefas para copiar e adaptar</h2>
+<details open><summary>1. Passar um texto técnico para linguagem simples</summary>
+<div class="pedido"><pre>Reescreva o texto abaixo para um gestor que não é estatístico.
+Mantenha todos os números, unidades, anos e ressalvas.
+Explique cada termo técnico na primeira vez em que aparecer.
+No fim, liste as ressalvas do original e diga em que frase cada uma ficou.
+
+Texto: [trecho de estudo publicado]</pre></div>
+<p><strong>Como conferir:</strong> marque números e ressalvas no original e procure cada um na nova versão.</p></details>
+<details><summary>2. Montar o roteiro de uma nota técnica</summary>
+<div class="pedido"><pre>Vou escrever uma nota técnica de 4 páginas sobre [tema] para [público].
+A pergunta que ela responde é: [pergunta].
+Os achados que já confirmei são: [lista].
+Proponha a ordem das seções e, para cada uma, a pergunta que ela responde.
+Aponte que evidência ainda falta. Não escreva o texto e não crie achados.</pre></div>
+<p><strong>Como conferir:</strong> todo achado do roteiro precisa existir na sua lista. Se apareceu um novo, apague.</p></details>
+<details><summary>3. Limpar uma base pública com código</summary>
+<div class="pedido"><pre>Escreva um script em [R ou Python] para ler o arquivo [nome].csv, separado por ponto e vírgula.
+Colunas: [nomes e o que significam].
+O script deve:
+- filtrar o Espírito Santo pelo código de UF 32;
+- somar matrículas por município e ano;
+- parar com uma mensagem se houver município repetido no mesmo ano, código vazio ou total diferente da soma das linhas.
+Comente cada etapa e não altere o arquivo original.</pre></div>
+<p><strong>Como conferir:</strong> some um município à mão e compare. Confira também se o resultado tem 78 municípios e se o total bate com a publicação oficial.</p></details>
+<details><summary>4. Entender um script herdado</summary>
+<div class="pedido"><pre>Explique este script para quem vai mantê-lo a partir de hoje.
+1. Diga em um parágrafo o que entra e o que sai.
+2. Descreva cada bloco.
+3. Liste valores fixos no código que deveriam ser parâmetros.
+4. Aponte o que pode quebrar se a base do próximo ano mudar.
+Separe o que está no código do que é suposição sua.
+
+[código sem senhas nem caminhos internos]</pre></div>
+<p><strong>Como conferir:</strong> rode com uma amostra pequena e veja se cada bloco faz o que a explicação diz.</p></details>
+<details><summary>5. Fazer a primeira leitura de um artigo</summary>
+<div class="pedido"><pre>Com base apenas no PDF anexado, preencha uma tabela com: pergunta, dados, período, método, resultado principal e limitações declaradas pelos autores.
+Para cada item, informe a página e copie uma frase curta que o sustente.
+Se a informação não estiver no artigo, escreva "não informado".</pre></div>
+<p><strong>Como conferir:</strong> abra as páginas citadas. O resumo ajuda a decidir se vale ler, mas não substitui a leitura do que você vai citar.</p></details>
+<details><summary>6. Padronizar nomes de municípios</summary>
+<div class="pedido"><pre>Tenho duas tabelas com nomes de municípios escritos de formas diferentes.
+Escreva um código que remova acentos e espaços extras e junte as tabelas.
+Não corrija por semelhança automaticamente: gere uma lista dos nomes sem par para eu decidir.
+Depois da junção, use o código IBGE de 7 dígitos como chave.</pre></div>
+<p><strong>Como conferir:</strong> resolva você a lista dos sem par. Junção “por semelhança” pode trocar um município por outro sem avisar.</p></details>
+<details><summary>7. Organizar respostas abertas</summary>
+<div class="pedido"><pre>Vou colar 30 respostas já anonimizadas de uma consulta.
+Proponha até 8 categorias, com definição e um exemplo de cada.
+Não classifique ainda. Aponte respostas que caberiam em mais de uma categoria.</pre></div>
+<p><strong>Como conferir:</strong> ajuste as categorias, classifique uma amostra à mão e só depois compare com a classificação da IA. Registre a taxa de concordância no método.</p></details>
+<details><summary>8. Receber críticas antes do parecerista</summary>
+<div class="pedido"><pre>Aja como um parecerista exigente da área de [área].
+Leia a seção de método abaixo e aponte as cinco objeções mais fortes.
+Para cada uma, diga que teste ou informação responderia à objeção.
+Não elogie e não reescreva o texto.
+
+[seu próprio texto, se a ferramenta for autorizada para ele]</pre></div>
+<p><strong>Como conferir:</strong> algumas objeções não farão sentido. Decida quais procedem. Nunca envie trabalho inédito de outra pessoa.</p></details>
+<h2 id="montar">Monte o seu pedido</h2>
+<p>Preencha os campos e copie o resultado. Nada do que você digita sai do seu navegador.</p>
+<form class="painel" id="montador">
+<div class="campos">
+<label>Contexto<textarea name="contexto" rows="3">Boletim sobre educação para gestores municipais que não são estatísticos.</textarea></label>
+<label>Tarefa<textarea name="tarefa" rows="3">Escreva três frases que descrevam a tabela.</textarea></label>
+<label>Material<textarea name="material" rows="3">[cole aqui a tabela pública]</textarea></label>
+<label>Limites<textarea name="limites" rows="3">Use só números da tabela. Não explique causas.</textarea></label>
+<label>Formato<textarea name="formato" rows="3">Lista com três frases de até 25 palavras.</textarea></label>
+</div>
+<p style="margin-top:1rem"><label><input type="checkbox" id="duvida" checked> Pedir que a IA pergunte quando faltar informação</label></p>
+<div class="pedido" style="margin-bottom:0" aria-live="polite"><pre id="pedido-montado"></pre></div>
+</form>
+<h2 id="erro">Ache o erro: a habilidade que mais importa</h2>
+<p>A IA recebeu a tabela e escreveu as cinco frases abaixo. Confira cada uma antes de clicar para ver a resposta.</p>
+<div class="painel">
+<div class="rolar" style="margin-top:0"><table><caption>Matrículas em três municípios fictícios</caption>
+<thead><tr><th scope="col">Município</th><th scope="col" class="n">2024</th><th scope="col" class="n">2025</th></tr></thead>
+<tbody><tr><td>A</td><td class="n">12.400</td><td class="n">13.020</td></tr><tr><td>B</td><td class="n">8.000</td><td class="n">7.600</td></tr><tr><td>C</td><td class="n">3.200</td><td class="n">3.360</td></tr><tr class="destaque"><td>&nbsp;Total</td><td class="n">23.600</td><td class="n">23.980</td></tr></tbody></table></div>
+<ul class="frases">
+<li><button type="button" aria-pressed="false" data-ok="1" data-por="Os dois totais estão na tabela.">As matrículas passaram de 23.600 para 23.980.</button></li>
+<li><button type="button" aria-pressed="false" data-ok="0" data-por="Conta errada: 380 ÷ 23.600 = 1,6%. Percentual em texto gerado se confere na calculadora.">Isso representa um aumento de 3,2%.</button></li>
+<li><button type="button" aria-pressed="false" data-ok="1" data-por="São 400 a menos sobre 8.000, ou 5,0%.">O município B foi o único a registrar queda, de 5,0%.</button></li>
+<li><button type="button" aria-pressed="false" data-ok="0" data-por="Leitura errada: A e C cresceram os mesmos 5,0%. A teve o maior aumento em número de alunos.">O município A teve o maior crescimento percentual.</button></li>
+<li><button type="button" aria-pressed="false" data-ok="0" data-por="Causa inventada: a tabela não diz nada sobre migração. É o erro mais perigoso, porque parece análise.">A queda em B se deve à mudança de famílias para o município A.</button></li>
+</ul>
+<p id="placar" aria-live="polite" style="margin:0;font-weight:600">0 de 5 frases conferidas.</p>
+</div>
+<h2 id="tempo">A IA está mesmo poupando tempo?</h2>
+<p>Conte também o tempo de pedir, ajustar e revisar. Os valores iniciais são só um exemplo: troque pelos seus.</p>
+<form class="painel" id="calculadora">
+<div class="campos">
+<label>Minutos do jeito habitual<input type="number" name="antes" min="0" value="90"></label>
+<label>Minutos pedindo e ajustando<input type="number" name="pedido" min="0" value="20"></label>
+<label>Minutos revisando<input type="number" name="revisao" min="0" value="25"></label>
+<label>Vezes por mês<input type="number" name="vezes" min="0" value="4"></label>
+</div>
+<div id="calc-saida" class="resultado" style="margin-top:1.2rem" aria-live="polite"></div>
+</form>
+<p>Uma tarefa boa para começar é frequente, fácil de conferir e feita com dado público. Se o processo muda a cada vez, padronize antes: o manual do Estado proíbe usar IA generativa para compensar falta de padronização.</p>
+</div></div>

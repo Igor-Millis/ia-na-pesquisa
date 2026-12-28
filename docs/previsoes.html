@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exemplo guiado: prever indicadores com IA, decisão por decisão | IA na pesquisa</title>
+<meta name="description" content="Como conduzir a IA em uma previsão de indicadores, com dados fictícios, código aberto e simulador do método de Holt.">
+<link rel="canonical" href="https://igor-millis.github.io/ia-na-pesquisa/previsoes.html">
+<meta property="og:title" content="Exemplo guiado: prever indicadores com IA, decisão por decisão">
+<meta property="og:description" content="Como conduzir a IA em uma previsão de indicadores, com dados fictícios, código aberto e simulador do método de Holt.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://igor-millis.github.io/ia-na-pesquisa/previsoes.html">
+<meta property="og:locale" content="pt_BR">
+<link rel="icon" href="assets/icone.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="assets/estilo.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<a class="pular" href="#conteudo">Ir para o conteúdo</a>
+<div class="barra"><div class="caixa">
+<span>Material independente de estudo. Não é página oficial.</span>
+<div class="acesso" role="group" aria-label="Acessibilidade">
+<button type="button" data-contraste aria-pressed="false">Contraste</button>
+<button type="button" data-fonte="-1" aria-label="Diminuir texto">A-</button>
+<button type="button" data-fonte="0" aria-label="Tamanho normal do texto">A=</button>
+<button type="button" data-fonte="1" aria-label="Aumentar texto">A+</button>
+</div></div></div>
+<header class="topo"><div class="caixa">
+<a class="marca" href="./"><strong>IA na pesquisa</strong><span>Guia prático para equipes<br>de pesquisa pública</span></a>
+</div></header>
+<nav class="menu" aria-label="Principal"><div class="caixa"><a href="./">Apresentação</a><a href="teoria.html">Teoria</a><a href="pratica.html">Prática</a><a href="previsoes.html" aria-current=page>Exemplo: previsões</a><a href="regras.html">Regras e cuidados</a><a href="comunicar.html">Como ensinar</a><a href="fontes.html">Fontes e glossário</a></div></nav>
+<main id="conteudo">
+<div class="caixa abre"><h1>Prever indicadores com IA, decisão por decisão</h1>
+<p>Um exemplo didático com 78 municípios fictícios. A IA escreve o código. A pergunta, as dúvidas e a decisão final são de quem conduz: aqui, você.</p></div>
+<div class="caixa pagina">
+<nav class="indice" aria-label="Nesta página"><p>Nesta página</p><ol><li><a href="#problema">O problema</a></li><li><a href="#papeis">Quem faz o quê</a></li><li><a href="#decisoes">Sete momentos em que a condução muda o resultado</a></li><li><a href="#simulador">Experimente: o que você teria percebido?</a></li><li><a href="#teste">O teste: qual método teria acertado?</a></li><li><a href="#limites">O que esse exemplo não prova</a></li><li><a href="#repetir">Para repetir na sua equipe</a></li></ol></nav>
+<div class="texto">
+<h2 id="problema">O problema</h2>
+<p>Imagine uma planilha com o percentual de crianças atendidas em 78 municípios, de 2014 a 2025. Você precisa prever os dois anos seguintes e informar um <strong>intervalo de 95%</strong>, a faixa em que o valor real deve cair em 95 de cada 100 casos.</p>
+<p>Pedir “preveja esses indicadores” a um chat não serve. A previsão tem de sair de um método estatístico que você possa explicar e repetir. Por isso o pedido é outro: que a IA escreva o código de um método escolhido por você.</p>
+<p>O método deste exemplo é o de <strong>Holt</strong>, que estima o nível atual da série e a tendência recente e projeta os dois para frente.</p>
+<h2 id="papeis">Quem faz o quê</h2>
+<div class="papeis">
+<div><h3>Você conduz</h3><p>Define a pergunta, o método, o prazo e o formato. Estranha resultados, pede comparações, decide e assina.</p></div>
+<div><h3>A IA executa</h3><p>Escreve o código, roda os testes, sugere alternativas e redige rascunhos.</p></div>
+<div><h3>Um colega critica</h3><p>Olha de fora e aponta o que você e a IA deixaram passar.</p></div>
+</div>
+<h2 id="decisoes">Sete momentos em que a condução muda o resultado</h2>
+<p>Em cada passo há uma frase que você poderia escrever para a IA.</p>
+<ol class="decisoes">
+<li><h3>Especifique a entrega, não só o tema</h3><p><q>Use o método de Holt, crie colunas para 2026 e 2027, mantenha a formatação e explique como calculou o intervalo.</q> Quanto mais claro o formato, menos retrabalho.</p></li>
+<li><h3>Procure valores impossíveis</h3><p>Sem cuidado extra, 121 das 468 previsões do teste passam de 100%. O código roda sem erro. A saída fácil é cortar em 100%, mas o corte esconde o problema. <q>Há previsões acima de 100%. Que alternativas existem além de cortar?</q></p></li>
+<li><h3>Não aceite uma solução única para tudo</h3><p>A IA pode sugerir uma transformação dos dados. <q>Ela serve para todos os indicadores? O que acontece quando há 0% ou 100%?</q> Percentuais pedem um tratamento, contagens pedem outro.</p></li>
+<li><h3>Limite o alcance e peça um plano</h3><p>Séries curtas não sustentam previsões longas. <q>Vamos prever só dois anos. Antes de executar, escreva o plano e espere minha aprovação.</q></p></li>
+<li><h3>Estranhe o que parece bonito</h3><p>Uma linha reta e estável pode ser prudência ou um modelo que ignora a tendência. <q>Por que quase todas as previsões ficaram retas?</q></p></li>
+<li><h3>Exija uma comparação justa</h3><p><q>Teste todos os métodos nos mesmos anos passados e inclua a opção mais simples: repetir o último valor.</q> Se o método sofisticado não ganhar da opção simples, você precisa saber.</p></li>
+<li><h3>Pergunte até conseguir explicar</h3><p><q>Explique cada coluna para quem nunca viu o projeto.</q> Se você não consegue defender um número em uma reunião, ele ainda não está pronto.</p></li>
+</ol>
+<h2 id="simulador">Experimente: o que você teria percebido?</h2>
+<p>A série abaixo é fictícia. O cálculo é o Holt amortecido, feito no seu navegador. Desligue a transformação e veja a previsão ultrapassar 100%. Depois leve o amortecimento para perto de zero.</p>
+<form class="painel" id="form-simulador">
+<div class="campos">
+<label><input type="checkbox" name="transf" checked> Transformar os dados (arco-seno)</label>
+<label>Amortecimento φ: <span id="phi-v"></span><input type="range" name="phi" min="0" max="1" step="0.05" value="0.9"></label>
+<label>Anos à frente: <span id="h-v"></span><input type="range" name="h" min="2" max="6" step="1" value="4"></label>
+</div>
+<div class="grafico" id="sim-grafico" style="margin-top:1.2rem"></div>
+<div class="legenda"><span><i style="border-color:var(--tinta)"></i>Observado</span><span><i style="border-color:var(--link);border-top-style:dashed"></i>Previsto</span><span><i class="fx"></i>Intervalo de 95%</span></div>
+<div id="sim-msg" class="resultado" aria-live="polite"></div>
+<details style="margin-top:1rem"><summary>Ver a tabela ou usar outra série</summary>
+<label class="campo">Percentuais a partir de 2018, separados por ponto e vírgula<input type="text" name="serie" value="84,2; 87,9; 88,6; 91,7; 92,1; 95,0; 95,4; 97,6"></label>
+<p id="sim-erro" role="alert" style="color:var(--verm);margin:.4rem 0"></p>
+<table><thead><tr><th scope="col">Ano</th><th scope="col" class="n">Previsão</th><th scope="col" class="n">Intervalo de 95%</th></tr></thead><tbody id="sim-tabela"></tbody></table>
+<p style="font-size:.9rem;margin-top:.8rem">Aqui α = 0,5, β = 0,3 e multiplicador 1,96 são fixos para simplificar. Em um trabalho real, eles são estimados ou calibrados com os dados.</p>
+</details>
+</form>
+<h2 id="teste">O teste: qual método teria acertado?</h2>
+<p>Ninguém sabe hoje qual previsão acertará. Dá para saber qual método teria acertado antes: esconde-se o final da série, prevê-se e compara-se com o que aconteceu. O exemplo faz isso 468 vezes, com os mesmos anos para todos os métodos.</p>
+<div class="rolar"><table><caption>Erro médio das previsões, em pontos percentuais (dados fictícios)</caption>
+<thead><tr><th scope="col">Método</th><th scope="col" class="n">Erro</th><th scope="col">Leitura</th></tr></thead>
+<tbody>
+<tr><th scope="row">Suavização simples</th><td class="n">2,59</td><td>Ignora a tendência</td></tr>
+<tr><th scope="row">Holt com corte em 100%</th><td class="n">2,46</td><td>Pior do que repetir o último valor</td></tr>
+<tr><th scope="row">Repetir o último valor</th><td class="n">1,98</td><td>A referência mínima</td></tr>
+<tr class="destaque"><th scope="row">Holt amortecido, com transformação</th><td class="n">1,48</td><td>O melhor neste exemplo</td></tr>
+</tbody></table></div>
+<div class="nota"><p><strong>Repare na segunda linha.</strong> A primeira solução que funcionou, Holt com corte, errava mais do que simplesmente repetir o último valor. Sem a comparação, ela teria ido para o relatório.</p></div>
+<p><strong>De cada 100 valores reais, quantos caíram no intervalo de “95%”?</strong></p>
+<div class="barras" role="img" aria-label="Holt com corte: 98,5%. Holt com transformação e intervalo calibrado: 95,1%. A meta é 95%.">
+<span>Holt com corte</span><div><i style="width:83.4%"></i>98,5%</div>
+<span class="sel">Versão calibrada</span><div class="sel"><i style="width:80.5%"></i>95,1%</div>
+</div>
+<p style="font-size:.92rem">Meta: 95%. Aqui o intervalo inicial era largo demais: acertava mais porque dizia menos. Em outros dados pode ocorrer o contrário, um intervalo estreito que promete segurança que não tem.</p>
+<p>Você pode conferir tudo: <a href="exemplo/previsao.py" download>baixe o código em Python</a> e os <a href="exemplo/dados_ficticios.csv" download>dados fictícios</a>. Rodar de novo produz os mesmos números.</p>
+<h2 id="limites">O que esse exemplo não prova</h2>
+<ul>
+<li>Os dados foram inventados com crescimento que desacelera perto de 100%, o que favorece o método vencedor. Com os seus dados, o vencedor pode ser outro. Por isso o teste vem antes da escolha.</li>
+<li>Previsões prolongam o passado recente. Elas não antecipam crises nem mudanças de política, e não são metas nem dados oficiais.</li>
+<li>O exemplo não mede tempo poupado. No seu trabalho, cronometre desde o início.</li>
+</ul>
+<h2 id="repetir">Para repetir na sua equipe</h2>
+<ul class="lista-check">
+<li><label><input type="checkbox"> Confirmar que a ferramenta está homologada para os dados</label></li>
+<li><label><input type="checkbox"> Trabalhar em cópias e guardar os originais</label></li>
+<li><label><input type="checkbox"> Pedir um plano e aprovar antes da execução</label></li>
+<li><label><input type="checkbox"> Começar por uma tabela e conferir algumas linhas à mão</label></li>
+<li><label><input type="checkbox"> Comparar com a referência mais simples possível</label></li>
+<li><label><input type="checkbox"> Testar no passado antes de confiar no futuro</label></li>
+<li><label><input type="checkbox"> Procurar valores impossíveis e gráficos estranhos</label></li>
+<li><label><input type="checkbox"> Guardar código, versão da ferramenta e principais pedidos</label></li>
+<li><label><input type="checkbox"> Declarar o uso de IA na nota de método</label></li>
+</ul>
+</div></div>
+
+</main>
+<div class="caixa"><a class="proxima" href="regras.html"><span>A seguir: Regras e cuidados</span><strong>O que pode, o que não pode e como declarar</strong></a></div>
+<footer class="rodape"><div class="caixa">
+<p><strong>IA na pesquisa</strong>, por <a href="https://igor-millis.github.io/pt/">Igor Millis</a>. Visual inspirado no portal do <a href="https://ijsn.es.gov.br/">Instituto Jones dos Santos Neves</a>. Este site não é oficial, não representa o Instituto nem o Governo do Estado e não substitui as normas do órgão.</p>
+<p>Feito com apoio de IA generativa, como explica a <a href="fontes.html#declaracao">declaração de uso</a>. Normas consultadas em 27/12/2026.</p>
+</div></footer>
+</body>
+</html>
