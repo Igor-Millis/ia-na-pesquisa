@@ -53,12 +53,12 @@ if (sem) {
   sem.onchange = () => {
     const f = new FormData(sem), dado = f.get("dado"), fer = f.get("ferramenta"), conf = f.get("conferir");
     if (!dado || !fer || !conf) return;
-    if (fer === "pessoal") return mostrar("pare", "Pare: ferramenta não autorizada", "O manual do Estado proíbe contas pessoais para dados governamentais e ferramentas sem homologação da STD. Procure o gestor de TI do órgão antes de continuar.");
-    if (fer === "naosei") return mostrar("pare", "Pare e pergunte primeiro", "Confirme com o gestor de TI se a ferramenta está homologada pela STD e para quais dados. Enquanto isso, faça a tarefa do jeito habitual.");
-    if (dado === "pessoal") return mostrar("pare", "Não envie esses dados ainda", "Ferramenta homologada não significa liberada para dado pessoal ou sigiloso. Consulte o encarregado de dados. Em muitos casos dá para pedir só o código, usando uma tabela fictícia com as mesmas colunas.");
+    if (fer === "pessoal") return mostrar("pare", "Pare: ferramenta não autorizada", "Conta pessoal ou versão gratuita não é lugar para material do trabalho. Pergunte à TI qual ferramenta você pode usar. Para aprender, use exemplos fictícios fora do trabalho.");
+    if (fer === "naosei") return mostrar("pare", "Pare e pergunte primeiro", "Confirme com a TI se a ferramenta é permitida e para quais dados. Enquanto isso, faça a tarefa do jeito habitual.");
+    if (dado === "pessoal") return mostrar("pare", "Não envie esses dados ainda", "Ferramenta autorizada não significa liberada para dado pessoal ou sigiloso. Consulte o encarregado de dados. Em muitos casos dá para pedir só o código, usando uma tabela fictícia com as mesmas colunas.");
     if (conf === "nao") return mostrar("atencao", "Atenção: falta quem confira", "Se você não consegue avaliar o resultado, combine a revisão com alguém da área antes de começar. Sem isso, a resposta não pode entrar no trabalho.");
-    if (dado === "interno") return mostrar("atencao", "Pode, com cuidado", "Confira se a homologação cobre informação interna e envie só o trecho necessário. Revise o resultado e registre o uso.");
-    mostrar("siga", "Pode seguir", "Dado público, ferramenta homologada e resultado que você consegue conferir. Revise contra a fonte e declare o uso no produto final.");
+    if (dado === "interno") return mostrar("atencao", "Pode, com cuidado", "Confira se a autorização cobre informação interna e envie só o trecho necessário. Revise o resultado e registre o uso.");
+    mostrar("siga", "Pode seguir", "Dado público, ferramenta autorizada e resultado que você consegue conferir. Revise contra a fonte e declare o uso no produto final.");
   };
 }
 

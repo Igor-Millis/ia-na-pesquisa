@@ -1,8 +1,8 @@
 # IA na pesquisa
 
-Tutorial em português sobre o uso de IA em equipes de pesquisa pública: teoria, exemplos práticos, um exemplo guiado de previsão com dados fictícios, regras de uso e roteiro de oficina.
+Guia pessoal de Igor Millis sobre o uso de IA na pesquisa: teoria, exemplos práticos, um exemplo guiado de previsão com dados fictícios, regras de uso e roteiro de oficina.
 
-Material independente. Não é página oficial do Instituto Jones dos Santos Neves nem do Governo do Espírito Santo.
+Projeto pessoal. O visual é inspirado no portal do Instituto Jones dos Santos Neves, mas o site não é do Instituto.
 
 ## Como editar
 

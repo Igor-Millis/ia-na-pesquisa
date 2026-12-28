@@ -3,8 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Como a IA generativa funciona e onde ela erra | IA na pesquisa</title>
+<title>Como a IA generativa funciona e onde ela erra | Igor Millis</title>
 <meta name="description" content="O essencial sobre modelos de linguagem para quem faz pesquisa: como geram texto, por que inventam e como pedir bem.">
+<meta name="author" content="Igor Millis">
 <link rel="canonical" href="https://igor-millis.github.io/ia-na-pesquisa/teoria.html">
 <meta property="og:title" content="Como a IA generativa funciona e onde ela erra">
 <meta property="og:description" content="O essencial sobre modelos de linguagem para quem faz pesquisa: como geram texto, por que inventam e como pedir bem.">
@@ -15,13 +16,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap">
-<link rel="stylesheet" href="assets/estilo.css">
-<script src="assets/site.js" defer></script>
+<link rel="stylesheet" href="assets/estilo.css?v=2">
+<script src="assets/site.js?v=2" defer></script>
 </head>
 <body>
 <a class="pular" href="#conteudo">Ir para o conteúdo</a>
 <div class="barra"><div class="caixa">
-<span>Material independente de estudo. Não é página oficial.</span>
+<div class="pessoal"><a href="https://igor-millis.github.io/pt/">Meu portfólio</a><a href="https://github.com/Igor-Millis">GitHub</a><a href="https://www.linkedin.com/in/igor-millis-3aa9551a6/">LinkedIn</a></div>
 <div class="acesso" role="group" aria-label="Acessibilidade">
 <button type="button" data-contraste aria-pressed="false">Contraste</button>
 <button type="button" data-fonte="-1" aria-label="Diminuir texto">A-</button>
@@ -29,9 +30,10 @@
 <button type="button" data-fonte="1" aria-label="Aumentar texto">A+</button>
 </div></div></div>
 <header class="topo"><div class="caixa">
-<a class="marca" href="./"><strong>IA na pesquisa</strong><span>Guia prático para equipes<br>de pesquisa pública</span></a>
+<a class="marca" href="./"><strong>IGOR MILLIS</strong><span>IA NA PESQUISA<br>GUIA PRÁTICO</span></a>
+<p class="lema">Um guia pessoal de IA<br>para quem trabalha com pesquisa</p>
 </div></header>
-<nav class="menu" aria-label="Principal"><div class="caixa"><a href="./">Apresentação</a><a href="teoria.html" aria-current=page>Teoria</a><a href="pratica.html">Prática</a><a href="previsoes.html">Exemplo: previsões</a><a href="regras.html">Regras e cuidados</a><a href="comunicar.html">Como ensinar</a><a href="fontes.html">Fontes e glossário</a></div></nav>
+<nav class="menu" aria-label="Principal"><div class="caixa"><a href="./">Apresentação</a><a href="teoria.html" aria-current=page>Teoria</a><a href="pratica.html">Prática</a><a href="previsoes.html">Exemplo: previsões</a><a href="regras.html">Cuidados</a><a href="comunicar.html">Como ensinar</a><a href="fontes.html">Fontes e glossário</a></div></nav>
 <main id="conteudo">
 <div class="caixa abre"><h1>Como a IA funciona, só o que muda o seu trabalho</h1>
 <p>Você não precisa saber programar para usar bem. Precisa entender por que uma resposta bem escrita pode estar errada.</p></div>
@@ -48,13 +50,13 @@
 <li><strong>Ela tende a concordar com você.</strong> “Meu método está bom, certo?” pede um elogio. “Quais são os três pontos mais fracos deste método?” pede uma análise.</li>
 </ul>
 <h2 id="tipos">IA analítica e IA generativa fazem trabalhos diferentes</h2>
-<p>O manual do Governo do Estado separa as duas, e essa distinção evita boa parte dos erros.</p>
+<p>Separar as duas evita boa parte dos erros.</p>
 <div class="rolar"><table>
 <thead><tr><th scope="col"></th><th scope="col">IA analítica</th><th scope="col">IA generativa</th></tr></thead>
 <tbody>
 <tr><th scope="row">Para que serve</th><td>Prever, classificar e estimar a partir de dados</td><td>Escrever, resumir, traduzir e ajudar com código</td></tr>
 <tr><th scope="row">Exemplo</th><td>Modelo de Holt para projetar matrículas</td><td>Rascunho da explicação do modelo</td></tr>
-<tr><th scope="row">Mesma entrada, mesma saída?</th><td>É o que o manual exige</td><td>Nem sempre</td></tr>
+<tr><th scope="row">Mesma entrada, mesma saída?</th><td>Sim, se o código e os dados forem fixos</td><td>Nem sempre</td></tr>
 <tr><th scope="row">Pode ser a fonte de um número?</th><td>Sim, com método documentado</td><td>Não. O número vem da base ou do código</td></tr>
 </tbody></table></div>
 <div class="nota"><p><strong>A regra que mais uso:</strong> não peça o número à conversa. Peça o código que calcula o número, rode o código e confira o resultado. O código pode ser lido, testado e repetido.</p></div>
@@ -100,8 +102,8 @@
 </main>
 <div class="caixa"><a class="proxima" href="pratica.html"><span>A seguir: Prática</span><strong>Oito tarefas de pesquisa com IA, com pedido pronto e conferência</strong></a></div>
 <footer class="rodape"><div class="caixa">
-<p><strong>IA na pesquisa</strong>, por <a href="https://igor-millis.github.io/pt/">Igor Millis</a>. Visual inspirado no portal do <a href="https://ijsn.es.gov.br/">Instituto Jones dos Santos Neves</a>. Este site não é oficial, não representa o Instituto nem o Governo do Estado e não substitui as normas do órgão.</p>
-<p>Feito com apoio de IA generativa, como explica a <a href="fontes.html#declaracao">declaração de uso</a>. Normas consultadas em 27/12/2026.</p>
+<p><strong>IA na pesquisa</strong> é um projeto pessoal de <a href="https://igor-millis.github.io/pt/">Igor Millis</a>. O visual é inspirado no portal do <a href="https://ijsn.es.gov.br/">Instituto Jones dos Santos Neves</a>, mas o site é meu, não do Instituto.</p>
+<p><a href="fontes.html#declaracao">Como a IA foi usada neste site</a></p>
 </div></footer>
 </body>
 </html>

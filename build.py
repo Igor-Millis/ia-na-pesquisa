@@ -5,11 +5,11 @@ from pathlib import Path
 RAIZ = Path(__file__).parent
 BASE = "https://igor-millis.github.io/ia-na-pesquisa/"
 PAGINAS = [
-    ("index", "Apresentação", "IA na pesquisa: guia prático para começar", "Tutorial de IA para equipes de pesquisa pública: teoria curta, exemplos para copiar, um exemplo guiado de previsão e as regras que valem no Espírito Santo."),
+    ("index", "Apresentação", "IA na pesquisa: guia prático para começar", "Guia pessoal de Igor Millis sobre IA na pesquisa: teoria curta, exemplos para copiar e um exemplo guiado de previsão."),
     ("teoria", "Teoria", "Como a IA generativa funciona e onde ela erra", "O essencial sobre modelos de linguagem para quem faz pesquisa: como geram texto, por que inventam e como pedir bem."),
     ("pratica", "Prática", "Oito tarefas de pesquisa com IA, com pedido pronto e conferência", "Pedidos prontos para copiar, forma de conferir cada resultado, um exercício de revisão e uma calculadora de tempo."),
     ("previsoes", "Exemplo: previsões", "Exemplo guiado: prever indicadores com IA, decisão por decisão", "Como conduzir a IA em uma previsão de indicadores, com dados fictícios, código aberto e simulador do método de Holt."),
-    ("regras", "Regras e cuidados", "O que pode, o que não pode e como declarar", "Manual de IA do Governo do ES, portaria do CNPq e diretrizes europeias traduzidas para o dia a dia da pesquisa."),
+    ("regras", "Cuidados", "Os cuidados que evitam problema", "Teste rápido antes de usar IA, erros comuns, como declarar o uso e o que dizem as normas."),
     ("comunicar", "Como ensinar", "Como apresentar IA a quem nunca usou", "Roteiro de oficina, respostas às dúvidas mais comuns e plano de quatro semanas para uma equipe começar."),
     ("fontes", "Fontes e glossário", "Fontes, glossário e autoria", "Documentos consultados, termos explicados e declaração de uso de IA neste site."),
 ]
@@ -19,8 +19,9 @@ MODELO = """<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{titulo} | IA na pesquisa</title>
+<title>{titulo} | Igor Millis</title>
 <meta name="description" content="{descricao}">
+<meta name="author" content="Igor Millis">
 <link rel="canonical" href="{url}">
 <meta property="og:title" content="{titulo}">
 <meta property="og:description" content="{descricao}">
@@ -31,13 +32,13 @@ MODELO = """<!DOCTYPE html>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap">
-<link rel="stylesheet" href="assets/estilo.css">
-<script src="assets/site.js" defer></script>
+<link rel="stylesheet" href="assets/estilo.css?v=2">
+<script src="assets/site.js?v=2" defer></script>
 </head>
 <body>
 <a class="pular" href="#conteudo">Ir para o conteúdo</a>
 <div class="barra"><div class="caixa">
-<span>Material independente de estudo. Não é página oficial.</span>
+<div class="pessoal"><a href="https://igor-millis.github.io/pt/">Meu portfólio</a><a href="https://github.com/Igor-Millis">GitHub</a><a href="https://www.linkedin.com/in/igor-millis-3aa9551a6/">LinkedIn</a></div>
 <div class="acesso" role="group" aria-label="Acessibilidade">
 <button type="button" data-contraste aria-pressed="false">Contraste</button>
 <button type="button" data-fonte="-1" aria-label="Diminuir texto">A-</button>
@@ -45,7 +46,8 @@ MODELO = """<!DOCTYPE html>
 <button type="button" data-fonte="1" aria-label="Aumentar texto">A+</button>
 </div></div></div>
 <header class="topo"><div class="caixa">
-<a class="marca" href="./"><strong>IA na pesquisa</strong><span>Guia prático para equipes<br>de pesquisa pública</span></a>
+<a class="marca" href="./"><strong>IGOR MILLIS</strong><span>IA NA PESQUISA<br>GUIA PRÁTICO</span></a>
+<p class="lema">Um guia pessoal de IA<br>para quem trabalha com pesquisa</p>
 </div></header>
 <nav class="menu" aria-label="Principal"><div class="caixa">{menu}</div></nav>
 <main id="conteudo">
@@ -53,8 +55,8 @@ MODELO = """<!DOCTYPE html>
 </main>
 {proxima}
 <footer class="rodape"><div class="caixa">
-<p><strong>IA na pesquisa</strong>, por <a href="https://igor-millis.github.io/pt/">Igor Millis</a>. Visual inspirado no portal do <a href="https://ijsn.es.gov.br/">Instituto Jones dos Santos Neves</a>. Este site não é oficial, não representa o Instituto nem o Governo do Estado e não substitui as normas do órgão.</p>
-<p>Feito com apoio de IA generativa, como explica a <a href="fontes.html#declaracao">declaração de uso</a>. Normas consultadas em 27/12/2026.</p>
+<p><strong>IA na pesquisa</strong> é um projeto pessoal de <a href="https://igor-millis.github.io/pt/">Igor Millis</a>. O visual é inspirado no portal do <a href="https://ijsn.es.gov.br/">Instituto Jones dos Santos Neves</a>, mas o site é meu, não do Instituto.</p>
+<p><a href="fontes.html#declaracao">Como a IA foi usada neste site</a></p>
 </div></footer>
 </body>
 </html>
